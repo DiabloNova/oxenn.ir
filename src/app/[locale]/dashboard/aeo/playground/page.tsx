@@ -540,7 +540,7 @@ export default function AeoPlaygroundPage() {
                         {selectedDef.variables.map((v) => (
                           <div key={v.name}>
                             <Input
-                              label={v.name}
+                              label={v.description ? `${v.name} — ${v.description}` : v.name}
                               type="text"
                               value={variableValues[v.name] || ""}
                               onChange={(e) => setVariableValues({ ...variableValues, [v.name]: e.target.value })}

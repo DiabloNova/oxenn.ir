@@ -596,7 +596,7 @@ export default function AeoContentIntelligenceDashboard() {
                     <span>{isRtl ? "شجره‌نامه ارزیابی و مراجع استنادی (Traceable Evidence)" : "Traceable Evidence Tree"}</span>
                   </CardTitle>
                   <CardDescription className="text-xs">
-                    {isRtl ? "«چرا این صفحه این نمره را دریافت کرد؟» - رهگیری از نمره نهایی تا شواهد کلامی" : "&quot;Why did this page receive this score?&quot; - audit trail tracing contributing parameters"}
+                    {isRtl ? "«چرا این صفحه این نمره را دریافت کرد؟» - رهگیری از نمره نهایی تا شواهد کلامی" : "“Why did this page receive this score?” - audit trail tracing contributing parameters"}
                   </CardDescription>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs leading-relaxed font-mono">
