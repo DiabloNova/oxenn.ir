@@ -119,7 +119,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
     {
       id: "geo-optimization",
       icon: Zap,
-      name: isFa ? "بهینه‌سازی موتورهای پاسخگو (GEO)" : "Generative Engine Optimization",
+      name: isFa ? "بهینه‌سازی برای موتورهای پاسخ‌گو و مولد" : "Generative Engine Optimization",
       desc: isFa ? "سامان‌دهی ساختار صفحات و داده‌های توصیفی برای درک بهتر محتوای سایت توسط خزنده‌ها." : "Format page structure, XML schemas, and semantic data to guarantee optimal parsing by AI crawlers."
     },
     {
@@ -168,7 +168,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
             </h2>
             <p className="text-sm text-[var(--text-secondary)] leading-relaxed font-medium">
               {isFa
-                ? "کافی است آدرس وب‌سایت خود را برای اجرای تحلیل خودکار مبتنی بر Firecrawl و جمنی وارد کنید."
+                ? "کافی است نشانی وب‌سایت خود را وارد کنید تا ساختار و محتوای آن با کمک ابزارهای هوشمند بررسی شود."
                 : "Submit your domain target to deploy active crawlers, map semantic triples, and check your AI discovery health."}
             </p>
           </div>
@@ -329,7 +329,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                       )}
                     </div>
                     <div className="pt-2 border-t border-white/5 flex justify-between text-[10px] text-slate-400">
-                      <span>{isFa ? "صفحه مرجع: /docs/knowledge-graph" : "Citation Target: /docs/knowledge-graph"}</span>
+                      <span>{isFa ? "صفحه مرجع: نمودار دانش" : "Citation Target: /docs/knowledge-graph"}</span>
                       <span className="text-emerald-400">✓ {isFa ? "لینک معتبر" : "VALID HYPERLINK"}</span>
                     </div>
                   </div>
@@ -516,7 +516,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
             <div className="glass-panel p-6 rounded-2xl border border-[var(--glass-border)] bg-[var(--glass-bg)] text-center space-y-3">
               <ShieldCheck size={36} className="mx-auto text-[#38bdf8]" />
               <h4 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "امنیت داده‌ها" : "SSO & MFA Ready"}</h4>
-              <p className="text-base text-slate-800 dark:text-slate-200 leading-relaxed font-semibold">{isFa ? "پشتیبانی کامل از SAML SSO و تایید دومرحله‌ای" : "Full enterprise SAML Single Sign-On integration."}</p>
+              <p className="text-base text-slate-800 dark:text-slate-200 leading-relaxed font-semibold">{isFa ? "ورود یکپارچه و تأیید هویت دومرحله‌ای" : "Full enterprise SAML Single Sign-On integration."}</p>
             </div>
 
             <div className="glass-panel p-6 rounded-2xl border border-[var(--glass-border)] bg-[var(--glass-bg)] text-center space-y-3">
@@ -675,11 +675,11 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
           <div className="text-center max-w-3xl mx-auto space-y-4">
             <span className="text-xs uppercase font-black tracking-widest text-[#38bdf8]">{isFa ? "محیط برنامه‌نویسان و راهنمای استقرار" : "DEVELOPER & API HUB"}</span>
             <h2 className="font-display font-black text-3xl md:text-4xl text-gradient-brand">
-              {isFa ? "پیش‌نمایش مرکز مستندات فنی و API" : "System Documentation Hub"}
+              {isFa ? "پیش‌نمایش مرکز مستندات فنی و راهنمای برنامه‌نویسی" : "System Documentation Hub"}
             </h2>
             <p className="text-[var(--text-secondary)]">
               {isFa
-                ? "پلتفرم ما مجهز به REST API قدرتمند، کیت‌های توسعه نرم‌افزار (SDK) و هوک‌های امن برای توسعه‌دهندگان است."
+                ? "اوژن امکان اتصال سامانه‌های دیگر، توسعه ابزارهای اختصاصی و دریافت اعلان‌های خودکار و امن را برای برنامه‌نویسان فراهم می‌کند."
                 : "Explore core concepts, REST API reference, webhooks, and developer guidelines to scale custom setups."}
             </p>
           </div>
@@ -918,7 +918,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
           </h2>
           <p className="text-base md:text-lg text-[var(--text-secondary)] font-medium leading-relaxed max-w-2xl mx-auto">
             {isFa
-              ? "آدرس دامنه خود را بلافاصله آنالیز کنید تا تگ‌های متادیتا و سلامت ساختار آن در خزش Firecrawl سنجش گردد."
+              ? "نشانی وب‌سایت خود را وارد کنید تا داده‌های توصیفی، ساختار صفحه‌ها و امکان دسترسی به محتوای آن بررسی شود."
               : "Analyze your website structure right now to check meta elements, H1 tags, and crawler indexability status."}
           </p>
 
