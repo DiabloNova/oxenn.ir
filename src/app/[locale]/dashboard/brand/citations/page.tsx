@@ -97,7 +97,7 @@ export default function AeoCitationsPage() {
         <div>
           <h1 className="text-2xl font-black text-[var(--text-primary)] font-display flex items-center gap-2.5">
             <Link2 className="text-[var(--sky-blue-500)]" size={24} />
-            <span>{isRtl ? "داشبورد هوشمندی استنادات (Citation Intelligence)" : "Citation Intelligence Dashboard"}</span>
+            <span>{isRtl ? "پیشخوان هوشمندی استنادها" : "Citation Intelligence Dashboard"}</span>
           </h1>
           <p className="text-xs text-[var(--text-secondary)] mt-1.5 max-w-2xl leading-relaxed">
             {isRtl
@@ -130,7 +130,7 @@ export default function AeoCitationsPage() {
               <CardHeader className="border-b border-[var(--border)]/50 pb-3">
                 <CardTitle className="text-xs font-black text-[var(--text-primary)] uppercase tracking-wider flex items-center gap-2">
                   <Percent size={14} className="text-[var(--sky-blue-500)]" />
-                  <span>{isRtl ? "سهم استنادات (Citation Share)" : "Citation Share Matrix"}</span>
+                  <span>{isRtl ? "سهم استنادها" : "Citation Share Matrix"}</span>
                 </CardTitle>
                 <CardDescription className="text-[10px]">
                   {isRtl ? "سهم مراجع متعلق به برند ما در مقایسه با رقبا" : "Share of voice calculated across total cited URLs"}
@@ -164,7 +164,7 @@ export default function AeoCitationsPage() {
               <CardHeader className="border-b border-[var(--border)]/50 pb-3">
                 <CardTitle className="text-xs font-black text-[var(--text-primary)] uppercase tracking-wider flex items-center gap-2 text-amber-500">
                   <AlertTriangle size={14} />
-                  <span>{isRtl ? "خلاهای استنادی رقابتی (Citation Gaps - Task 4.4)" : "Actionable Citation Gaps"}</span>
+                  <span>{isRtl ? "شکاف‌های استنادی و فرصت‌های بهبود" : "Actionable Citation Gaps"}</span>
                 </CardTitle>
                 <CardDescription className="text-[10px]">
                   {isRtl ? "سیگنال‌های استخراج شده برای موتور پیشنهادها" : "High-authority sources citing competitors but omitting our owned brand"}
