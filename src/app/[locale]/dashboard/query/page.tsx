@@ -79,7 +79,7 @@ export default function RAGQueryPage() {
   };
 
   const strings = {
-    title: isRtl ? "جستجوی معنایی و عیب‌یابی RAG" : "Semantic Search & RAG Diagnostics",
+    title: isRtl ? "جستجوی معنایی و بازیابی اطلاعات" : "Semantic Search & RAG Diagnostics",
     description: isRtl
       ? "در گراف دانش و بانک برداری مستأجر خود به صورت همزمان جستجو کنید، قطعات متنی مرجع را بازیابی کرده و پاسخ‌های غنی‌شده را بررسی نمایید."
       : "Query your isolated tenant vector store. Retrieve matching semantic context chunks and inspect synthesized RAG diagnostics.",
@@ -102,7 +102,7 @@ export default function RAGQueryPage() {
     alignment: isRtl ? "میزان انطباق معنایی" : "RAG Alignment Score",
     similarity: isRtl ? "شباهت" : "Similarity",
     sourceChunk: isRtl ? "چانک مرجع" : "Source Chunk",
-    emptyStateTitle: isRtl ? "درگاه آزمایش و تشخیص RAG" : "RAG Diagnostic Sandbox",
+    emptyStateTitle: isRtl ? "محیط آزمایش جستجوی معنایی" : "RAG Diagnostic Sandbox",
     emptyStateDesc: isRtl
       ? "برای شروع بازیابی معنایی و ارزیابی فرآیند سنتز، پرسش خود را در کادر بالا بنویسید."
       : "Enter a question in the search bar above to trigger multi-tenant semantic retrieval and examine the RAG pipeline output.",
