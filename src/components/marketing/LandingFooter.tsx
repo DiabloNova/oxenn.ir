@@ -2,13 +2,13 @@
 
 import React from "react";
 import Link from "next/link";
-import { ShieldCheck, Globe, AtSign, Send, Mail, MapPin, ArrowUpRight } from "lucide-react";
+import { ShieldCheck, Globe, AtSign, Send, MapPin, ArrowUpRight } from "lucide-react";
 import { useTheme } from "@/components/ThemeProvider";
 import { marketingContent as C } from "./content";
 import { SeorchableLogo } from "./SeorchableLogo";
 
 /**
- * Enterprise Sitemap Footer for seorchable.ir.
+ * Enterprise Sitemap Footer for oxenn.
  * Reorganized into exactly 6 requested groups: Products, Services, Documentation, Resources, Company, and Legal.
  * Preserves pre-existing links, routes, URLs, and pages.
  */
@@ -23,16 +23,16 @@ export function LandingFooter() {
         { label: isFa ? "میز فرماندهی هوشمند" : "Command Center", href: `/${language}/dashboard` },
         { label: isFa ? "تحلیل استاندارد برند" : "Standard Brand Audit", href: `/${language}/dashboard/audits` },
         { label: isFa ? "گراف دانش سازمانی" : "Enterprise Knowledge Graph", href: `/${language}/dashboard/entities` },
-        { label: isFa ? "جستجوی معنایی RAG" : "AI Semantic Discovery", href: `/${language}/dashboard/query` },
-        { label: isFa ? "پایش پرومپت‌ها" : "Prompt Monitoring", href: `/${language}/dashboard` },
-        { label: isFa ? "آنالیز موتورهای پاسخگو" : "AI Search Analytics", href: `/${language}/dashboard` },
+        { label: isFa ? "جستجوی هوشمند در دانش سازمانی" : "AI Semantic Discovery", href: `/${language}/dashboard/query` },
+        { label: isFa ? "پایش پرسش‌های کاربران" : "Prompt Monitoring", href: `/${language}/dashboard` },
+        { label: isFa ? "تحلیل جستجوهای هوشمند" : "AI Search Analytics", href: `/${language}/dashboard` },
       ],
     },
     {
       heading: isFa ? "خدمات" : "Services",
       links: [
-        { label: isFa ? "بهینه‌سازی GEO" : "GEO Optimization", href: `/${language}/solutions/geo` },
-        { label: isFa ? "بهینه‌سازی پاسخ‌ها AEO" : "AEO Optimization", href: `/${language}/solutions/aeo` },
+        { label: isFa ? "بهینه‌سازی برای موتورهای مولد" : "GEO Optimization", href: `/${language}/solutions/geo` },
+        { label: isFa ? "بهینه‌سازی برای موتورهای پاسخ‌گو" : "AEO Optimization", href: `/${language}/solutions/aeo` },
         { label: isFa ? "محافظت از برند" : "Brand Protection", href: `/${language}/solutions/protection` },
         { label: isFa ? "رادار پایش رقبا" : "Competitive Radar", href: `/${language}/solutions/radar` },
         { label: isFa ? "راهکارهای ویژه سازمانی" : "Enterprise Solutions", href: `/${language}/contact` },
@@ -43,8 +43,8 @@ export function LandingFooter() {
       links: [
         { label: isFa ? "مقدمه و شروع سریع" : "Getting Started", href: `/${language}/docs/introduction-to-brandgraph`, external: true },
         { label: isFa ? "مفاهیم اساسی پلتفرم" : "Platform Concepts", href: `/${language}/docs/infrastructure-architecture`, external: true },
-        { label: isFa ? "رابط برنامه‌نویسی REST API" : "REST API Reference", href: `/${language}/docs/ai-pipeline-architecture`, external: true },
-        { label: isFa ? "تامین‌کنندگان هوش زبانی" : "AI Providers", href: `/${language}/docs/introduction-to-brandgraph`, external: true },
+        { label: isFa ? "مستندات رابط برنامه‌نویسی" : "REST API Reference", href: `/${language}/docs/ai-pipeline-architecture`, external: true },
+        { label: isFa ? "سرویس‌های هوش مصنوعی" : "AI Providers", href: `/${language}/docs/introduction-to-brandgraph`, external: true },
         { label: isFa ? "امنیت و جداسازی داده" : "Architecture & Security", href: `/${language}/docs/multi-tenant-isolation`, external: true },
       ],
     },
@@ -56,8 +56,8 @@ export function LandingFooter() {
         { label: isFa ? "وبلاگ مهندسی" : "Corporate Blog", href: `/${language}/blog` },
         { label: isFa ? "مطالعات موردی موفقیت" : "Case Studies", href: `/${language}/blog` },
         { label: isFa ? "بنچ‌مارک‌های صنعت" : "Industry Benchmarks", href: `/${language}/blog` },
-        { label: isFa ? "کیت‌های توسعه (SDKs)" : "Official SDK Library", href: `/${language}/docs/knowledge-graph-design`, external: true },
-        { label: isFa ? "هوک‌های وب (Webhooks)" : "Webhooks Stream", href: `/${language}/docs/ai-pipeline-architecture`, external: true },
+        { label: isFa ? "بسته‌های توسعه نرم‌افزار" : "Official SDK Library", href: `/${language}/docs/knowledge-graph-design`, external: true },
+        { label: isFa ? "اعلان‌های خودکار وب" : "Webhooks Stream", href: `/${language}/docs/ai-pipeline-architecture`, external: true },
       ],
     },
     {
@@ -83,7 +83,7 @@ export function LandingFooter() {
   ];
 
   const socialChannels = [
-    { icon: Globe, label: "Website", href: `/${language}` },
+    { icon: Globe, label: isFa ? "وب‌سایت" : "Website", href: `/${language}` },
     { icon: AtSign, label: "LinkedIn", href: "https://linkedin.com" },
     { icon: Send, label: "X / Telegram", href: "https://t.me" },
   ];
@@ -108,10 +108,6 @@ export function LandingFooter() {
             </p>
 
             <div className="space-y-2.5 text-xs text-[var(--text-muted)] font-bold">
-              <div className="flex items-center gap-2">
-                <Mail size={14} className="text-[#38bdf8]" />
-                <span>info@seorchable.ir</span>
-              </div>
               <div className="flex items-center gap-2">
                 <MapPin size={14} className="text-[#f97316]" />
                 <span>{isFa ? "تهران، پارک فناوری پردیس" : "Tehran, Pardis Technology Park"}</span>
