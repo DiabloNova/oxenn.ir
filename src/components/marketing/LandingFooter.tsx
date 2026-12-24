@@ -103,7 +103,7 @@ export function LandingFooter() {
 
             <p className="text-sm text-[var(--text-secondary)] leading-relaxed text-balance">
               {isFa
-                ? "اکوسیستم پیشرو مدیریت حضور، بهینه‌سازی موتورهای پاسخگو (GEO & AEO) و مانیتورینگ دیده‌شدن برند در مدل‌های هوش مصنوعی."
+                ? "اوژن به کسب‌وکارها کمک می‌کند جایگاه برند خود را در پاسخ‌های سامانه‌های هوشمند بشناسند و برای بهبود آن تصمیم‌های دقیق‌تری بگیرند."
                 : "The enterprise-defining AI Visibility, Generative Engine Optimization, and conversational search analytics software platform."}
             </p>
 
