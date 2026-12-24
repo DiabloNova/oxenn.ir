@@ -23,7 +23,7 @@ export default function CompetitivePage() {
       <div className="space-y-6">
         <div>
           <h1 className="text-2xl font-black tracking-tight text-[var(--text-primary)] font-display">
-            {isRtl ? "تحلیل رقابتی هوشمند (Competitive Intel)" : "Competitive Intelligence"}
+            {isRtl ? "تحلیل هوشمند رقبا" : "Competitive Intelligence"}
           </h1>
           <p className="text-xs text-[var(--text-secondary)] mt-1">
             {isRtl
