@@ -8,23 +8,40 @@ import FloatingSidebar from "../../../components/navigation/FloatingSidebar";
 import GlobalNavigationControls from "@/components/navigation/GlobalNavigationControls";
 import "../globals.css";
 
-export const metadata: Metadata = {
-  title: {
-    default: `${siteConfig.name} — هوشمندی و دیده‌شدن برند سئورچبل`,
-    template: `%s | ${siteConfig.name}`,
-  },
-  description:
-    "سنجش، محافظت و بهینه‌سازی نحوه‌ی ارجاع به برند شما در ChatGPT، Gemini، Claude و Perplexity. پلتفرم نسل‌بعدی AEO و GEO با سئورچبل seorchable.ir.",
-  keywords: ["AEO", "GEO", "Brand Intelligence", "AI visibility", "سئورچبل", "seorchable.ir", "دیده‌شدن برند"],
-  metadataBase: new URL(siteConfig.url),
-  openGraph: {
-    title: siteConfig.name,
-    description: siteConfig.description,
-    url: siteConfig.url,
-    siteName: siteConfig.name,
-    type: "website",
-  },
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const isFa = locale === "fa";
+  const brandName = isFa ? "اوژن" : "oxenn";
+  const title = isFa
+    ? "اوژن | تحلیل و بهبود حضور برند در فضای هوش مصنوعی"
+    : "oxenn | AI brand visibility and optimization";
+  const description = isFa
+    ? "اوژن به کسب‌وکارها کمک می‌کند تصویر برند خود را در سامانه‌های هوش مصنوعی بشناسند، فرصت‌های بهبود را پیدا کنند و حضور مؤثرتری در فضای دیجیتال بسازند."
+    : "oxenn helps businesses understand how AI-powered search and answer systems represent their brands, identify opportunities, and improve their digital presence.";
+
+  return {
+    title: {
+      default: title,
+      template: isFa ? `%s | اوژن` : `%s | oxenn`,
+    },
+    description,
+    keywords: isFa
+      ? ["اوژن", "تحلیل برند", "دیده‌شدن در نتایج جستجو", "هوش مصنوعی", "بهینه‌سازی موتورهای پاسخ‌گو"]
+      : ["oxenn", "AI visibility", "brand intelligence", "answer engine optimization"],
+    metadataBase: new URL(siteConfig.url),
+    openGraph: {
+      title,
+      description,
+      url: siteConfig.url,
+      siteName: brandName,
+      type: "website",
+    },
+  };
+}
 
 export const viewport: Viewport = {
   themeColor: [

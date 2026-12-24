@@ -1,11 +1,11 @@
 // Application metadata configuration
 export const siteConfig = {
-  name: "seorchable.ir",
-  description: "Next-generation software for measuring, tracking, and optimizing brand visibility across generative search engines, answer engines, and LLMs.",
-  url: "https://seorchable.ir",
-  ogImage: "https://seorchable.ir/og.png",
+  name: "oxenn",
+  description: "AI visibility and brand intelligence for answer engines and generative search.",
+  url: "https://oxenn.ir",
+  ogImage: "https://oxenn.ir/icon.svg",
   links: {
-    github: "https://github.com/seorchable",
+    github: "https://github.com/DiabloNova/oxenn.ir",
   },
 };
 

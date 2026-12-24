@@ -124,7 +124,7 @@ export default function AeoContentIntelligenceDashboard() {
         <div>
           <h1 className="text-2xl font-black text-[var(--text-primary)] font-display flex items-center gap-2.5">
             <BookOpen className="text-[var(--sky-blue-500)]" size={24} />
-            <span>{isRtl ? "هوشمندی محتوای AEO" : "AEO Content Intelligence"}</span>
+            <span>{isRtl ? "هوشمندی محتوا برای موتورهای پاسخ‌گو" : "AEO Content Intelligence"}</span>
             <span className="px-2.5 py-0.5 text-[10px] font-bold bg-gradient-to-r from-[var(--sky-blue-500)] to-blue-600 text-white rounded-full uppercase tracking-wider">
               Task 5.4 Active
             </span>
@@ -193,7 +193,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <Award size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "نمره آمادگی AEO محتوا" : "AEO Content Readiness Score"}</span>
+                    <span>{isRtl ? "امتیاز آمادگی محتوا برای پاسخ‌گویی" : "AEO Content Readiness Score"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-6 flex flex-col items-center justify-center space-y-4">
@@ -225,7 +225,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <AlertTriangle size={16} className="text-amber-500" />
-                    <span>{isRtl ? "سیگنال‌های موتور پیشنهادها (Task 4.4)" : "Action Engine Alert Signals"}</span>
+                    <span>{isRtl ? "نشانه‌های بهبود و پیشنهادهای کاربردی" : "Action Engine Alert Signals"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3">
@@ -260,7 +260,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <FileText size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "قابلیت پاسخ‌دهی کلامی (Answerability)" : "Conversational Answerability"}</span>
+                    <span>{isRtl ? "توان پاسخ‌گویی محتوا" : "Conversational Answerability"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -315,7 +315,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <GitBranch size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "پوشش مفاهیم معنایی (Semantic Coverage)" : "Semantic Coverage (Anti-Spam Proof)"}</span>
+                    <span>{isRtl ? "پوشش مفاهیم و موضوعات" : "Semantic Coverage (Anti-Spam Proof)"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -353,7 +353,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <Network size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "پوشش موجودیت‌های معنایی (Entity Coverage)" : "Entity Coverage"}</span>
+                    <span>{isRtl ? "پوشش موجودیت‌های مرتبط" : "Entity Coverage"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -396,7 +396,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <QuestionIcon size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "پوشش سوالات شبیه‌سازی شده (Question Coverage)" : "Prompt & Question Coverage"}</span>
+                    <span>{isRtl ? "پوشش پرسش‌های شبیه‌سازی‌شده" : "Prompt & Question Coverage"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -430,7 +430,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <Link2 size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "قابلیت و آمادگی ارجاع استنادی (Citation Readiness)" : "Citation Readiness Characteristics"}</span>
+                    <span>{isRtl ? "آمادگی محتوا برای استناد" : "Citation Readiness Characteristics"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -470,7 +470,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <List size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "کیفیت ساختار محتوایی (Structured Answers)" : "Semantic HTML & Structured Answers"}</span>
+                    <span>{isRtl ? "کیفیت ساختار پاسخ‌ها" : "Semantic HTML & Structured Answers"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -486,7 +486,7 @@ export default function AeoContentIntelligenceDashboard() {
                       { label: isRtl ? "بهره‌گیری از لیست‌های بالت‌دار" : "List structure", ok: activeAnalysis.structuredAnswerQuality.hasLists, text: activeAnalysis.structuredAnswerQuality.findings.listQuality },
                       { label: isRtl ? "بهره‌گیری از جداول داده" : "Tables present", ok: activeAnalysis.structuredAnswerQuality.hasTables, text: activeAnalysis.structuredAnswerQuality.findings.tableQuality },
                       { label: isRtl ? "تعاریف صریح و واژه‌نامه" : "Definitions present", ok: activeAnalysis.structuredAnswerQuality.hasDefinitions, text: activeAnalysis.structuredAnswerQuality.findings.definitionQuality },
-                      { label: isRtl ? "ساختار جفت‌سازی سوال و پاسخ (FAQ)" : "FAQ Q&A structure", ok: activeAnalysis.structuredAnswerQuality.hasFAQStructure, text: activeAnalysis.structuredAnswerQuality.findings.questionAnswerPairing }
+                      { label: isRtl ? "ساختار پرسش‌ها و پاسخ‌های پرتکرار" : "FAQ Q&A structure", ok: activeAnalysis.structuredAnswerQuality.hasFAQStructure, text: activeAnalysis.structuredAnswerQuality.findings.questionAnswerPairing }
                     ].map((item, idx) => (
                       <div key={idx} className="p-2 border border-[var(--border)]/40 rounded-lg space-y-0.5">
                         <div className="flex items-center gap-1.5 font-bold text-[var(--text-primary)]">
@@ -509,7 +509,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <ArrowLeftRight size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "همترازی دوطرفه گراف دانش (Knowledge Graph Alignment)" : "Bidirectional Knowledge Graph Alignment"}</span>
+                    <span>{isRtl ? "هم‌راستایی دوطرفه نمودار دانش" : "Bidirectional Knowledge Graph Alignment"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -551,7 +551,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <Clock size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "فرصت‌های استخراج شده سوالات متداول (FAQ Opportunities)" : "FAQ Opportunities Portfolio"}</span>
+                    <span>{isRtl ? "فرصت‌های شناسایی پرسش‌های پرتکرار" : "FAQ Opportunities Portfolio"}</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="py-4 space-y-3 text-xs">
@@ -583,7 +583,7 @@ export default function AeoContentIntelligenceDashboard() {
                 <CardHeader className="border-b border-[var(--border)]/50 pb-4">
                   <CardTitle className="text-sm font-black text-[var(--text-primary)] flex items-center gap-2">
                     <GitBranch size={16} className="text-[var(--sky-blue-500)]" />
-                    <span>{isRtl ? "شجره‌نامه ارزیابی و مراجع استنادی (Traceable Evidence)" : "Traceable Evidence Tree"}</span>
+                    <span>{isRtl ? "مسیر ارزیابی و شواهد قابل پیگیری" : "Traceable Evidence Tree"}</span>
                   </CardTitle>
                   <CardDescription className="text-xs">
                     {isRtl ? "«چرا این صفحه این نمره را دریافت کرد؟» - رهگیری از نمره نهایی تا شواهد کلامی" : "\"Why did this page receive this score?\" - audit trail tracing contributing parameters"}

@@ -106,25 +106,25 @@ export default function PricingPage() {
       : "Start measuring and optimizing your LLM footprint. Choose the subscription matching your scale.",
 
     // Plans Copy
-    freeTitle: isRtl ? "پلن رایگان (Free)" : "Free",
+    freeTitle: isRtl ? "طرح رایگان" : "Free",
     freePrice: "0",
     freeDesc: isRtl ? "برای آزمایش اولیه ساختار و خزش فرضی" : "Perfect for initial audit evaluations",
     freeFeatures: isRtl
       ? ["ممیزی دامنه‌های محدود", "شاخص دیده‌شدن پایه", "خلاصه گزارش‌های آماری"]
       : ["Limited brand audits", "Basic visibility scoring", "Historical overview summaries"],
 
-    proTitle: isRtl ? "پلن حرفه‌ای (Professional)" : "Professional",
+    proTitle: isRtl ? "طرح حرفه‌ای" : "Professional",
     proPrice: isRtl ? "۱,۵۰۰,۰۰۰" : "49",
     proDesc: isRtl ? "برای رشد مستمر و پایش دائم دیده‌شدن" : "For growing startups & active brands",
     proFeatures: isRtl
-      ? ["پایش مداوم و خودکار", "گزارش‌های پیشرفته PDF", "تحلیل عمیق بر مبنای جمنی", "دسترسی به ۲ فضای کاری مجزا"]
+      ? ["پایش مداوم و خودکار", "گزارش‌های پیشرفته و قابل دریافت", "تحلیل عمیق بر مبنای جمنی", "دسترسی به ۲ فضای کاری مجزا"]
       : ["Continuous brand monitoring", "Advanced PDF export reports", "Google Gemini insights access", "Up to 2 active brand workspaces"],
 
-    entTitle: isRtl ? "پلن سازمانی (Enterprise)" : "Enterprise",
+    entTitle: isRtl ? "طرح سازمانی" : "Enterprise",
     entPrice: isRtl ? "تماس بگیرید" : "Custom",
     entDesc: isRtl ? "برای برندهای بزرگ سازمانی و هلدینگ‌ها" : "For large scale holding groups & agencies",
     entFeatures: isRtl
-      ? ["تعداد نامحدود فضاهای کاری", "دسترسی کامل اعضای تیم", "دسترسی تام به REST API و MCP", "پشتیبانی ۲۴ ساعته اختصاصی"]
+      ? ["تعداد نامحدود فضاهای کاری", "دسترسی کامل اعضای تیم", "دسترسی کامل به رابط برنامه‌نویسی و ابزارهای اتصال", "پشتیبانی ۲۴ ساعته اختصاصی"]
       : ["Unlimited active brands", "Multi-seat team workspace access", "Full REST API & MCP Server access", "Dedicated priority support agent"],
 
     currency: isRtl ? "تومان / ماه" : "$ / mo",
@@ -206,7 +206,7 @@ export default function PricingPage() {
           {/* PROFESSIONAL PLAN (Popular Gradient Border) */}
           <div className="relative rounded-3xl p-[2px] bg-gradient-to-br from-[var(--sky-blue-500)] to-[var(--orange-500)] shadow-xl transform md:-translate-y-2">
             <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-[var(--sky-blue-500)] to-[var(--orange-500)] text-white text-[9px] font-black rounded-full uppercase tracking-widest shadow-md">
-              {isRtl ? "محبوب‌ترین پلن" : "MOST POPULAR"}
+              {isRtl ? "محبوب‌ترین طرح" : "MOST POPULAR"}
             </span>
             <Card className="h-full border-none bg-slate-950/95 backdrop-blur-md rounded-[22px] flex flex-col justify-between text-start">
               <CardHeader className="pb-4">

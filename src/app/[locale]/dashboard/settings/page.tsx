@@ -39,9 +39,9 @@ export default function SettingsPage() {
       : "Manage corporate workspace profiles, fetch programmatical API Keys, configure authorization rules and crawler targets.",
     companyLabel: isRtl ? "نام رسمی سازمان" : "Official Organization Name",
     domainLabel: isRtl ? "دامنه اختصاصی فضا" : "Primary Audited Root Domain",
-    apiKeyLabel: isRtl ? "کلید دسترسی معتبر (API Token)" : "Secret Integration API Key",
+    apiKeyLabel: isRtl ? "کلید دسترسی معتبر" : "Secret Integration API Key",
     apiKeyDesc: isRtl
-      ? "از این کلید اختصاصی برای ادغام ربات‌های خزش معنایی در پروتکل زمینه مدل (MCP) خود استفاده کنید."
+      ? "از این کلید برای اتصال ابزارهای بررسی و گردآوری اطلاعات وب‌سایت به سامانه‌های هوشمند خود استفاده کنید."
       : "Use this token to authenticate programmatic crawling pipelines inside your LLMs via our MCP server context.",
     saveBtn: isRtl ? "ذخیره تغییرات پیکربندی" : "Save Workspace Changes",
     successMsg: isRtl ? "تنظیمات فضای کاری با موفقیت به‌روزرسانی شد." : "Workspace configuration parameters updated successfully."
@@ -116,7 +116,7 @@ export default function SettingsPage() {
           <CardHeader className="pb-3 border-b border-[var(--border)]">
             <CardTitle className="text-sm font-black flex items-center gap-2 text-[var(--orange-500)]">
               <Key size={16} />
-              <span>{isRtl ? "کلیدهای دسترسی API" : "Developer Credentials"}</span>
+              <span>{isRtl ? "کلیدهای دسترسی برنامه‌نویسی" : "Developer Credentials"}</span>
             </CardTitle>
             <CardDescription className="text-xs">{strings.apiKeyDesc}</CardDescription>
           </CardHeader>

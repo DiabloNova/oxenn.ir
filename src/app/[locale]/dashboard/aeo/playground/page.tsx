@@ -317,7 +317,7 @@ export default function AeoPlaygroundPage() {
         <div>
           <h1 className="text-2xl font-black text-[var(--text-primary)] font-display flex items-center gap-2.5">
             <Layers className="text-[var(--sky-blue-500)]" size={24} />
-            <span>{isRtl ? "استودیو هوشمند پرامپت (Prompt Intelligence)" : "Prompt Intelligence Studio"}</span>
+            <span>{isRtl ? "محیط هوشمند طراحی و ارزیابی پرسش‌ها" : "Prompt Intelligence Studio"}</span>
           </h1>
           <p className="text-xs text-[var(--text-secondary)] mt-1.5 max-w-2xl leading-relaxed">
             {isRtl
@@ -469,7 +469,7 @@ export default function AeoPlaygroundPage() {
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>
                           <label className="text-[10px] uppercase font-bold text-[var(--text-muted)] mb-1 block">
-                            {isRtl ? "عبارت کرون (Cron Expression)" : "Cron Expression"}
+                            {isRtl ? "الگوی زمان‌بندی اجرا" : "Cron Expression"}
                           </label>
                           <input
                             type="text"
@@ -735,7 +735,7 @@ export default function AeoPlaygroundPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-1">
                   <label className="text-[10px] uppercase font-bold text-[var(--text-muted)] block">
-                    {isRtl ? "دسته‌بندی (Category)" : "Category"}
+                    {isRtl ? "دسته‌بندی" : "Category"}
                   </label>
                   <select
                     value={newCategory}
@@ -752,7 +752,7 @@ export default function AeoPlaygroundPage() {
                 </div>
                 <div className="space-y-1">
                   <label className="text-[10px] uppercase font-bold text-[var(--text-muted)] block">
-                    {isRtl ? "هدف خریدار (Intent)" : "Intent"}
+                    {isRtl ? "هدف کاربر" : "Intent"}
                   </label>
                   <select
                     value={newIntent}
@@ -771,7 +771,7 @@ export default function AeoPlaygroundPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-1">
                   <label className="text-[10px] uppercase font-bold text-[var(--text-muted)] block">
-                    {isRtl ? "تعریف متغیرها (فرمت: name=default)" : "Variables (format: name=default)"}
+                    {isRtl ? "تعریف متغیرها (نام متغیر و مقدار پیش‌فرض)" : "Variables (format: name=default)"}
                   </label>
                   <input
                     type="text"

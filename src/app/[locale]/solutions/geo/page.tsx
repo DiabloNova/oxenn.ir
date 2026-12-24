@@ -25,10 +25,10 @@ export default function GeoSolutionPage({ params }: { params: Promise<{ locale: 
           <div className="text-center space-y-4">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-xs font-bold text-sky-400">
               <Sparkles size={12} className="animate-pulse" />
-              <span>{isFa ? "بهینه‌سازی GEO" : "GEO Optimization"}</span>
+              <span>{isFa ? "بهینه‌سازی برای موتورهای مولد" : "GEO Optimization"}</span>
             </span>
             <h1 className="font-display font-black text-4xl sm:text-5xl text-gradient-brand">
-              {isFa ? "بهینه‌سازی موتورهای جستجوی هوشمند (GEO)" : "Generative Engine Optimization"}
+              {isFa ? "بهینه‌سازی برای موتورهای مولد" : "Generative Engine Optimization"}
             </h1>
             <p className="text-lg text-[var(--text-secondary)] leading-relaxed max-w-2xl mx-auto">
               {isFa
@@ -59,7 +59,7 @@ export default function GeoSolutionPage({ params }: { params: Promise<{ locale: 
             </p>
 
             <div className="p-4 rounded-xl border border-sky-500/20 bg-sky-500/5 space-y-2">
-              <h4 className="text-xs font-bold text-sky-400">{isFa ? "مزایای کلیدی بهینه‌سازی GEO" : "Core GEO Benefits"}</h4>
+              <h4 className="text-xs font-bold text-sky-400">{isFa ? "مزایای کلیدی بهینه‌سازی برای موتورهای مولد" : "Core GEO Benefits"}</h4>
               <ul className="text-xs text-[var(--text-muted)] space-y-1 font-semibold">
                 <li className="flex items-center gap-1.5">
                   <CheckCircle size={14} className="text-emerald-500" />

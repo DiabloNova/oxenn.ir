@@ -90,7 +90,7 @@ export default function BrandMonitoringPage() {
         <div>
           <h1 className="text-2xl font-black text-[var(--text-primary)] font-display flex items-center gap-2.5">
             <Award className="text-[var(--sky-blue-500)] animate-pulse" size={24} />
-            <span>{isRtl ? "مرکز هوشمندی برند (AI Brand Intelligence)" : "AI Brand Intelligence Center"}</span>
+            <span>{isRtl ? "مرکز هوشمندی برند" : "AI Brand Intelligence Center"}</span>
           </h1>
           <p className="text-xs text-[var(--text-secondary)] mt-1.5 max-w-2xl leading-relaxed">
             {isRtl
@@ -123,7 +123,7 @@ export default function BrandMonitoringPage() {
               <CardHeader className="border-b border-[var(--border)]/50 pb-3 bg-[var(--border)]/10">
                 <CardTitle className="text-xs font-black text-[var(--text-primary)] uppercase tracking-wider flex items-center gap-2">
                   <ShieldCheck size={14} className="text-[var(--sky-blue-500)]" />
-                  <span>{isRtl ? "نشان اعتبار برند (AI Brand Authority)" : "AI Brand Authority"}</span>
+                  <span>{isRtl ? "شاخص اعتبار برند" : "AI Brand Authority"}</span>
                 </CardTitle>
                 <CardDescription className="text-[10px]">
                   {isRtl ? "شاخص کلی اعتبار برند بر اساس شواهد مدل‌ها" : "Composite reputation signal evaluated across search answers"}
@@ -146,9 +146,9 @@ export default function BrandMonitoringPage() {
 
                     <div className="space-y-2 max-w-xs mx-auto text-xs">
                       {[
-                        { label: isRtl ? "پوشش ذکر نام (Prompts Coverage)" : "Mention Coverage", val: metrics.mentionCoverage },
-                        { label: isRtl ? "انضمام در مراجع (Citation Backing)" : "Citation Backing", val: metrics.citationSupportScore },
-                        { label: isRtl ? "پایداری پیشنهادها (Recommendations)" : "Recommendation Rate", val: metrics.recommendationPresenceScore }
+                        { label: isRtl ? "پوشش پرسش‌های مرتبط با برند" : "Mention Coverage", val: metrics.mentionCoverage },
+                        { label: isRtl ? "پشتوانه منابع استنادی" : "Citation Backing", val: metrics.citationSupportScore },
+                        { label: isRtl ? "پایداری پیشنهادهای ارائه‌شده" : "Recommendation Rate", val: metrics.recommendationPresenceScore }
                       ].map((sub, sIdx) => (
                         <div key={sIdx} className="space-y-1">
                           <div className="flex justify-between text-[10px] font-semibold text-[var(--text-secondary)]">
@@ -171,7 +171,7 @@ export default function BrandMonitoringPage() {
               <CardHeader className="border-b border-[var(--border)]/50 pb-3">
                 <CardTitle className="text-xs font-black text-[var(--text-primary)] uppercase tracking-wider flex items-center gap-2 text-amber-500">
                   <AlertTriangle size={14} />
-                  <span>{isRtl ? "سیگنال‌های اقدام و بهبود رتبه (Task 4.4 Alerts)" : "Actionable Reputation Signals"}</span>
+                  <span>{isRtl ? "هشدارهای اقدام و بهبود جایگاه" : "Actionable Reputation Signals"}</span>
                 </CardTitle>
                 <CardDescription className="text-[10px]">
                   {isRtl ? "پیشنهادهای استخراج شده برای موتور تصمیم‌گیری خودکار" : "Reputation gaps and boosting opportunities actively dispatched to Action Engine"}

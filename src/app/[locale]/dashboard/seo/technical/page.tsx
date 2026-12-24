@@ -282,7 +282,7 @@ export default function TechnicalSeoPage() {
                   {finding.evidence && Object.keys(finding.evidence).length > 0 && (
                     <div className="p-2.5 rounded bg-[var(--border)]/20 border border-[var(--border)] font-mono text-[11px] text-[var(--text-secondary)] space-y-1">
                       <span className="font-semibold text-[10px] uppercase text-[var(--text-muted)] block font-sans">
-                        {isRtl ? "شواهد قطعی سیگنال (Evidence):" : "Deterministic Evidence:"}
+                        {isRtl ? "شواهد قطعی و قابل بررسی:" : "Deterministic Evidence:"}
                       </span>
                       <pre className="whitespace-pre-wrap break-all text-[10px] dir-ltr text-start text-[var(--text-primary)]">
                         {JSON.stringify(finding.evidence, null, 2)}

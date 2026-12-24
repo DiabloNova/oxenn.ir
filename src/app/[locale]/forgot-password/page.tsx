@@ -31,7 +31,7 @@ export default function ForgotPasswordPage({ params }: { params: Promise<{ local
     successDesc: isFa
       ? `اگر ایمیل ${email} در سیستم ثبت شده باشد، دستورالعمل‌های بازیابی رمز عبور را ظرف چند دقیقه دریافت خواهید کرد.`
       : `If ${email} is registered with us, a secure password recovery message has been sent.`,
-    checkSpam: isFa ? "لطفاً پوشه Spam یا Junk ایمیل خود را نیز بررسی کنید." : "Be sure to check your spam/junk folder if it doesn't arrive.",
+    checkSpam: isFa ? "لطفاً پوشه هرزنامه ایمیل خود را نیز بررسی کنید." : "Be sure to check your spam/junk folder if it doesn't arrive.",
   };
 
   const validateForm = () => {

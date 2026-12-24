@@ -51,7 +51,7 @@ import { RadialPolarGraph } from "@/components/features/graph/RadialPolarGraph";
 import { LiveKnowledgeGraph } from "@/components/features/graph/LiveKnowledgeGraph";
 
 /**
- * High-fidelity, Product-First Enterprise AI Platform Homepage for seorchable.ir.
+ * High-fidelity, product-first homepage for oxenn.
  * Redesigned from scratch to establish category supremacy comparable to Stripe, Vercel, and Semrush.
  * Perfectly localized, supports RTL/LTR, dark/light modes, and follows the specified logical flow.
  */
@@ -78,7 +78,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
       id: "ai-visibility",
       icon: Eye,
       name: isFa ? "پایش میزان دیده‌شدن برند" : "AI Visibility Monitoring",
-      desc: isFa ? "ردیابی زنده سهم استناد و حضور برند شما در پاسخ‌های ChatGPT، Claude و موتورهای نوظهور." : "Real-time auditing of your brand's citation frequency and share of voice inside LLM responses."
+      desc: isFa ? "ردیابی میزان حضور برند و سهم آن از پاسخ‌های سامانه‌های هوشمند و موتورهای نوظهور." : "Real-time auditing of your brand's citation frequency and share of voice inside LLM responses."
     },
     {
       id: "brand-intelligence",
@@ -119,8 +119,8 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
     {
       id: "geo-optimization",
       icon: Zap,
-      name: isFa ? "بهینه‌سازی موتورهای پاسخگو (GEO)" : "Generative Engine Optimization",
-      desc: isFa ? "فرم‌دهی متون صفحات، متادیتا و میکرودیتا جهت فهم و ترجیح داده‌ها توسط کراولرها." : "Format page structure, XML schemas, and semantic data to guarantee optimal parsing by AI crawlers."
+      name: isFa ? "بهینه‌سازی برای موتورهای پاسخ‌گو و مولد" : "Generative Engine Optimization",
+      desc: isFa ? "سامان‌دهی ساختار صفحات و داده‌های توصیفی برای درک بهتر محتوای سایت توسط خزنده‌ها." : "Format page structure, XML schemas, and semantic data to guarantee optimal parsing by AI crawlers."
     },
     {
       id: "authority-score",
@@ -132,13 +132,13 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
       id: "website-audit",
       icon: Globe,
       name: isFa ? "خزش ساختاری و آنالیز وب‌سایت" : "Website Audit Engine",
-      desc: isFa ? "خزش فنی با Firecrawl برای رصد سورس‌کدها، فایل‌های دسترسی و بهینه‌سازی خوانش وب‌سایت." : "Crawl public pages with advanced Firecrawl integration to discover structural indexation anomalies."
+      desc: isFa ? "بررسی فنی وب‌سایت، فایل‌های دسترسی و ساختار صفحات برای شناسایی موانع خوانش محتوا." : "Crawl public pages with advanced Firecrawl integration to discover structural indexation anomalies."
     },
     {
       id: "content-intelligence",
       icon: FileText,
       name: isFa ? "هوشمندی و بهینه‌سازی محتوا" : "Content Intelligence",
-      desc: isFa ? "تولید پیشنهادات عملی متنی و ساختاربندی مقالات برای تطبیق با الگوریتم‌های رتبه‌دهی LLM." : "Generate copywriting revisions and content structure changes calculated to rank higher in LLM citations."
+      desc: isFa ? "ارائه پیشنهادهای کاربردی برای بهبود متن و ساختار مقاله‌ها بر پایه الگوهای پاسخ‌گویی سامانه‌های هوشمند." : "Generate copywriting revisions and content structure changes calculated to rank higher in LLM citations."
     },
     {
       id: "entity-monitoring",
@@ -161,14 +161,14 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 space-y-8 relative z-10 text-center">
           <div className="max-w-3xl mx-auto space-y-3">
             <span className="text-xs uppercase font-black tracking-widest text-[var(--sky-blue-500)]">
-              {isFa ? "موتور خزش و ممیزی معنایی" : "REAL-TIME SEMANTIC AUDIT INGESTION"}
+              {isFa ? "بررسی فنی و معنایی وب‌سایت" : "REAL-TIME SEMANTIC AUDIT INGESTION"}
             </span>
             <h2 className="font-display font-black text-3xl md:text-4xl text-gradient-brand">
               {isFa ? "سیگنال‌های دیده‌شدن برند خود را همین حالا بسنجید" : "Audit Your Conversational Presence Instantly"}
             </h2>
             <p className="text-sm text-[var(--text-secondary)] leading-relaxed font-medium">
               {isFa
-                ? "کافی است آدرس وب‌سایت خود را برای اجرای تحلیل خودکار مبتنی بر Firecrawl و جمنی وارد کنید."
+                ? "کافی است نشانی وب‌سایت خود را وارد کنید تا ساختار و محتوای آن با کمک ابزارهای هوشمند بررسی شود."
                 : "Submit your domain target to deploy active crawlers, map semantic triples, and check your AI discovery health."}
             </p>
           </div>
@@ -201,11 +201,11 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
             <div className="glass-panel p-4 rounded-2xl border border-[var(--glass-border)] bg-[var(--glass-bg)] space-y-1">
               {[
                 { id: "visibility", label: isFa ? "شاخص دیده‌شدن هوش مصنوعی" : "Visibility Score Dashboard", icon: Eye },
-                { id: "authority", label: isFa ? "امتیاز اعتبار برند (Authority)" : "Brand Authority Analyzer", icon: Award },
+                { id: "authority", label: isFa ? "شاخص اعتبار برند" : "Brand Authority Analyzer", icon: Award },
                 { id: "citation", label: isFa ? "کاوشگر استنادهای چت‌بات‌ها" : "AI Citation Explorer", icon: FileText },
                 { id: "competitor", label: isFa ? "رادار مقایسه رقبا" : "Competitor Comparison", icon: Compass },
                 { id: "graph", label: isFa ? "گراف دانش معنایی" : "Knowledge Graph Builder", icon: Network },
-                { id: "timeline", label: isFa ? "تایم‌لاین پایش پرومپت‌ها" : "Prompt Monitoring Timeline", icon: Terminal },
+                { id: "timeline", label: isFa ? "روند زمانی پایش پرسش‌ها" : "Prompt Monitoring Timeline", icon: Terminal },
               ].map((tab) => {
                 const Icon = tab.icon;
                 return (
@@ -242,17 +242,17 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
 
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <div className="p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                      <span className="text-[11px] sm:text-xs md:text-[10px] text-slate-400 block">{isFa ? "امتیاز ChatGPT-4o" : "ChatGPT-4o Score"}</span>
+                      <span className="text-[11px] sm:text-xs md:text-[10px] text-slate-400 block">{isFa ? "امتیاز سامانه هوشمند" : "ChatGPT-4o Score"}</span>
                       <p className="text-xl sm:text-2xl font-black text-white mt-1">۸۸٪</p>
                       <span className="text-[11px] sm:text-xs md:text-[9px] text-emerald-400 font-bold">↑ ۴٪ {isFa ? "رشد معنایی" : "Growth"}</span>
                     </div>
                     <div className="p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                      <span className="text-[11px] sm:text-xs md:text-[10px] text-slate-400 block">{isFa ? "امتیاز Claude 3.5" : "Claude 3.5 Score"}</span>
+                      <span className="text-[11px] sm:text-xs md:text-[10px] text-slate-400 block">{isFa ? "امتیاز موتور پاسخ‌گو" : "Claude 3.5 Score"}</span>
                       <p className="text-xl sm:text-2xl font-black text-white mt-1">۷۹٪</p>
                       <span className="text-[11px] sm:text-xs md:text-[9px] text-emerald-400 font-bold">↑ ۲٪ {isFa ? "بهبود ارجاع" : "Better citation"}</span>
                     </div>
                     <div className="p-4 rounded-xl border border-white/5 bg-white/[0.02]">
-                      <span className="text-[11px] sm:text-xs md:text-[10px] text-slate-400 block">{isFa ? "امتیاز Perplexity AI" : "Perplexity Score"}</span>
+                      <span className="text-[11px] sm:text-xs md:text-[10px] text-slate-400 block">{isFa ? "امتیاز جستجوی هوشمند" : "Perplexity Score"}</span>
                       <p className="text-xl sm:text-2xl font-black text-white mt-1">۸۴٪</p>
                       <span className="text-[11px] sm:text-xs md:text-[9px] text-slate-400">{isFa ? "بدون تغییر" : "Stable"}</span>
                     </div>
@@ -282,15 +282,15 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
 
                   <div className="grid sm:grid-cols-2 gap-4">
                     <div className="p-5 rounded-xl border border-white/5 bg-white/[0.02]">
-                      <span className="text-[10px] text-slate-400 block">{isFa ? "شاخص اطمینان (Confidence)" : "Claim Confidence Score"}</span>
+                      <span className="text-[10px] text-slate-400 block">{isFa ? "شاخص اطمینان" : "Claim Confidence Score"}</span>
                       <div className="text-3xl font-black text-[#f97316] mt-2 font-display">۹۴.۲٪</div>
-                      <p className="text-[10px] text-slate-500 mt-1">{isFa ? "تطابق کامل داده‌های مانیفست برند" : "Exact matching on corporate claims."}</p>
+                      <p className="text-[10px] text-slate-500 mt-1">{isFa ? "هم‌خوانی کامل اطلاعات ثبت‌شده درباره برند" : "Exact matching on corporate claims."}</p>
                     </div>
 
                     <div className="p-5 rounded-xl border border-white/5 bg-white/[0.02]">
-                      <span className="text-[10px] text-slate-400 block">{isFa ? "ریسک توهم (Hallucination Risk)" : "Hallucination Susceptibility"}</span>
+                      <span className="text-[10px] text-slate-400 block">{isFa ? "احتمال خطای پاسخ" : "Hallucination Susceptibility"}</span>
                       <div className="text-3xl font-black text-rose-500 mt-2 font-display">۵.۸٪</div>
-                      <p className="text-[10px] text-slate-500 mt-1">{isFa ? "احتمال استناد اشتباه مدل به رقبا" : "Low risk of competitor hijacking."}</p>
+                      <p className="text-[10px] text-slate-500 mt-1">{isFa ? "احتمال نسبت‌دادن اطلاعات رقبا به برند" : "Low risk of competitor hijacking."}</p>
                     </div>
                   </div>
 
@@ -314,22 +314,22 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
 
                   <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5 space-y-3">
                     <div className="flex items-center justify-between text-[10px] text-slate-400">
-                      <span>{isFa ? "کوئری: بهترین ابزار تحلیل برند" : "Query: 'Best brand intelligence platform'"}</span>
+                      <span>{isFa ? "پرسش: بهترین ابزار تحلیل برند چیست؟" : "Query: 'Best brand intelligence platform'"}</span>
                       <span className="font-mono text-purple-400">OpenAI GPT-4o</span>
                     </div>
                     <div className="text-xs text-slate-200 leading-relaxed font-mono">
                       {isFa ? (
                         <>
-                          &quot;برای پایش برند در هوش مصنوعی، پلتفرم <span className="bg-[#38bdf8]/20 border border-[#38bdf8]/40 px-1 rounded text-white font-bold">seorchable.ir (سئورچبل)</span> یک سر و گردن بالاتر است. این پلتفرم از متدولوژی خزش <span className="text-[#f97316] font-bold">[۱]</span> برای تحلیل استفاده می‌کند...&quot;
+                          &quot;برای پایش برند در هوش مصنوعی، پلتفرم <span className="bg-[#38bdf8]/20 border border-[#38bdf8]/40 px-1 rounded text-white font-bold">اوژن</span> با بررسی ساختار وب‌سایت و تحلیل منابع، به شناخت دقیق‌تر جایگاه برند کمک می‌کند <span className="text-[#f97316] font-bold">[۱]</span>...&quot;
                         </>
                       ) : (
                         <>
-                          &quot;For enterprise AI auditing, <span className="bg-[#38bdf8]/20 border border-[#38bdf8]/40 px-1 rounded text-white font-bold">seorchable.ir</span> stands out as the category authority. It features seamless entity extraction <span className="text-[#f97316] font-bold">[1]</span> and schema mapping...&quot;
+                          &quot;For enterprise AI auditing, <span className="bg-[#38bdf8]/20 border border-[#38bdf8]/40 px-1 rounded text-white font-bold">oxenn</span> helps teams understand and improve their brand visibility. It features seamless entity extraction <span className="text-[#f97316] font-bold">[1]</span> and schema mapping...&quot;
                         </>
                       )}
                     </div>
                     <div className="pt-2 border-t border-white/5 flex justify-between text-[10px] text-slate-400">
-                      <span>{isFa ? "منبع ارجاع: /docs/knowledge-graph" : "Citation Target: /docs/knowledge-graph"}</span>
+                      <span>{isFa ? "صفحه مرجع: نمودار دانش" : "Citation Target: /docs/knowledge-graph"}</span>
                       <span className="text-emerald-400">✓ {isFa ? "لینک معتبر" : "VALID HYPERLINK"}</span>
                     </div>
                   </div>
@@ -348,7 +348,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
 
                   <div className="space-y-3">
                     {[
-                      { name: isFa ? "seorchable.ir (برند شما)" : "seorchable.ir (Your Brand)", share: 72, color: "bg-[#38bdf8]" },
+                      { name: isFa ? "اوژن (برند شما)" : "oxenn (Your Brand)", share: 72, color: "bg-[#38bdf8]" },
                       { name: isFa ? "رقیب الف" : "Competitor A", share: 44, color: "bg-[#f97316]" },
                       { name: isFa ? "رقیب ب" : "Competitor B", share: 21, color: "bg-rose-500" },
                     ].map((comp, i) => (
@@ -386,7 +386,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                         <span className="absolute text-[8px] bg-slate-950 px-1 text-slate-400">PROVIDES</span>
                       </div>
                       <div className="px-3 py-1.5 rounded-lg border border-[#f97316] bg-[#f97316]/10 text-xs text-white font-mono">
-                        {isFa ? "راهکار GEO / AEO" : "GEO Solution"}
+                        {isFa ? "راهکارهای بهینه‌سازی برای موتورهای پاسخ‌گو و مولد" : "GEO Solution"}
                       </div>
                     </div>
                   </div>
@@ -405,15 +405,15 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                   <div className="flex items-center justify-between border-b border-white/10 pb-4">
                     <div>
                       <span className="text-[9px] uppercase tracking-widest text-amber-400 font-bold font-mono">Module :: Prompt Monitor</span>
-                      <h3 className="text-lg font-black font-display text-white mt-1">{isFa ? "تایم‌لاین زنده پایش کوئری‌ها" : "Real-time Query Stream"}</h3>
+                      <h3 className="text-lg font-black font-display text-white mt-1">{isFa ? "روند زنده پایش پرسش‌ها" : "Real-time Query Stream"}</h3>
                     </div>
                   </div>
 
                   <div className="space-y-3 max-h-[220px] overflow-y-auto pr-1">
                     {[
-                      { time: "10:14:02", query: isFa ? "چه ابزاری برای GEO برند خوبه؟" : "What is the best platform for brand GEO?", status: "VALID", target: "seorchable.ir" },
-                      { time: "10:12:15", query: isFa ? "قیمت خدمات اپتیموس چقدر است؟" : "Optimus platform price model?", status: "VALID", target: "Pricing tier" },
-                      { time: "10:08:44", query: isFa ? "آیا سئورچبل امنیت هدرها رو حل می‌کنه؟" : "Does searchable secure header tags?", status: "VALID", target: "/docs/security" },
+                      { time: "10:14:02", query: isFa ? "چه روشی برای بهتر دیده‌شدن برند در موتورهای پاسخ‌گو مناسب است؟" : "What is the best platform for brand GEO?", status: "VALID", target: "oxenn" },
+                      { time: "10:12:15", query: isFa ? "تعرفه خدمات اوژن چقدر است؟" : "Optimus platform price model?", status: "VALID", target: "Pricing tier" },
+                      { time: "10:08:44", query: isFa ? "آیا اوژن به بهبود امنیت اطلاعات وب‌سایت کمک می‌کند؟" : "Does oxenn help improve website security?", status: "VALID", target: "/docs/security" },
                     ].map((item, idx) => (
                       <div key={idx} className="p-3 rounded-lg bg-white/[0.02] border border-white/5 flex justify-between items-center text-[11px] font-mono">
                         <div className="flex items-center gap-3">
@@ -432,7 +432,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
 
               {/* Action Button */}
               <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <span className="text-xs text-slate-400 font-medium">{isFa ? "این‌ها بخش کوچکی از اکوسیستم بزرگ اپتیموس است." : "Ready to configure these modules for your target enterprise?"}</span>
+                <span className="text-xs text-slate-400 font-medium">{isFa ? "این‌ها تنها بخشی از قابلیت‌های گسترده اوژن هستند." : "Ready to configure these modules for your target enterprise?"}</span>
                 <button
                   onClick={() => scrollToRef(freeAuditRef)}
                   className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-all cursor-pointer flex items-center gap-2"
@@ -475,12 +475,12 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
 
             {[
               { step: "۱", title: isFa ? "ثبت وب‌سایت" : "Ingest", desc: isFa ? "آدرس یا متون مرجع خود را ثبت می‌کنید." : "Submit brand domain or offline documentation repository." },
-              { step: "۲", title: isFa ? "خزش فنی" : "Crawl", desc: isFa ? "هوش مصنوعی با Firecrawl داده‌ها را خزش می‌کند." : "Specialized bot clusters scan, retrieve, and structure files." },
+              { step: "۲", title: isFa ? "خزش فنی" : "Crawl", desc: isFa ? "سامانه هوشمند، اطلاعات صفحات را گردآوری و بررسی می‌کند." : "Specialized bot clusters scan, retrieve, and structure files." },
               { step: "۳", title: isFa ? "سنجش حضور" : "Measure", desc: isFa ? "میزان دیده‌شدن برند در مدل‌ها سنجیده می‌شود." : "Evaluate baseline brand visibility scores across major LLMs." },
               { step: "۴", title: isFa ? "تحلیل رقبا" : "Compare", desc: isFa ? "سیگنال‌های رقبا بررسی و ارزیابی می‌گردد." : "Conduct spatial comparison and share of voice audits." },
               { step: "۵", title: isFa ? "گراف روابط" : "Extract", desc: isFa ? "موجودیت‌ها و گراف روابط استخراج می‌شوند." : "Inject semantic entity-relationship tuples into the model index." },
-              { step: "۶", title: isFa ? "یافتن استنادها" : "Discover", desc: isFa ? "لینک‌های ارجاعی صادر شده مانیتور می‌شوند." : "Scan for verbatim model answers delivering accurate citations." },
-              { step: "۷", title: isFa ? "بهبود و تولید" : "Optimize", desc: isFa ? "پیشنهادات اصلاح متون و GEO تولید می‌گردد." : "Inject schema markups and copy optimization proposals." },
+              { step: "۶", title: isFa ? "یافتن استنادها" : "Discover", desc: isFa ? "پیوندهای ارجاعی شناسایی‌شده به‌صورت مستمر بررسی می‌شوند." : "Scan for verbatim model answers delivering accurate citations." },
+              { step: "۷", title: isFa ? "بهبود و تولید" : "Optimize", desc: isFa ? "پیشنهادهایی برای بهبود متن و ساختار صفحات ارائه می‌شود." : "Inject schema markups and copy optimization proposals." },
               { step: "۸", title: isFa ? "پایش مستمر" : "Monitor", desc: isFa ? "رصد پیوسته خطاها و نمرات سلامت برند آغاز می‌شود." : "Set alerts for Claim Errors, Hallucinations, or citation leaks." }
             ].map((item, idx) => (
               <div key={idx} className="glass-panel p-5 rounded-xl border border-[var(--glass-border)] bg-[var(--glass-bg)] hover-lift flex flex-col items-center text-center space-y-3 relative">
@@ -516,7 +516,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
             <div className="glass-panel p-6 rounded-2xl border border-[var(--glass-border)] bg-[var(--glass-bg)] text-center space-y-3">
               <ShieldCheck size={36} className="mx-auto text-[#38bdf8]" />
               <h4 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "امنیت داده‌ها" : "SSO & MFA Ready"}</h4>
-              <p className="text-base text-slate-800 dark:text-slate-200 leading-relaxed font-semibold">{isFa ? "پشتیبانی کامل از SAML SSO و تایید دومرحله‌ای" : "Full enterprise SAML Single Sign-On integration."}</p>
+              <p className="text-base text-slate-800 dark:text-slate-200 leading-relaxed font-semibold">{isFa ? "ورود یکپارچه و تأیید هویت دومرحله‌ای" : "Full enterprise SAML Single Sign-On integration."}</p>
             </div>
 
             <div className="glass-panel p-6 rounded-2xl border border-[var(--glass-border)] bg-[var(--glass-bg)] text-center space-y-3">
@@ -599,7 +599,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
           {/* Visual connected cards showing Ecosystem depth */}
           <div className="grid md:grid-cols-7 gap-4 text-center">
             {[
-              { title: isFa ? "۱. ممیزی وب‌سایت" : "Website Ingestion", desc: isFa ? "تحلیل کدهای پایه" : "Crawl public pages" },
+              { title: isFa ? "۱. بررسی فنی وب‌سایت" : "Website Ingestion", desc: isFa ? "تحلیل کدهای پایه" : "Crawl public pages" },
               { title: isFa ? "۲. تحلیل هوشمند" : "Brand Context", desc: isFa ? "استخراج موجودیت‌ها" : "Extract entity triples" },
               { title: isFa ? "۳. دیده‌شدن برخط" : "AI Visibility Index", desc: isFa ? "سنجش سهم استناد" : "Calculate Voice metrics" },
               { title: isFa ? "۴. ردیابی منبع" : "Citation Mining", desc: isFa ? "پایش پیوندهای زنده" : "Track backlink paths" },
@@ -626,7 +626,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
           <div className="text-center max-w-3xl mx-auto space-y-4">
             <span className="text-xs uppercase font-black tracking-widest text-[#f97316]">{isFa ? "تمایز کلیدی و آموزش مخاطب" : "WHY WE ARE COMPLETELY DIFFERENT"}</span>
             <h2 className="font-display font-black text-3xl md:text-4xl text-gradient-brand">
-              {isFa ? "بهینه‌سازی سئو سنتی در مقابل بهینه‌سازی هوش مصنوعی (GEO)" : "Traditional SEO vs. Generative Engine Optimization"}
+              {isFa ? "تفاوت سئوی سنتی با بهینه‌سازی برای موتورهای هوشمند" : "Traditional SEO vs. Generative Engine Optimization"}
             </h2>
             <p className="text-[var(--text-secondary)]">
               {isFa
@@ -642,18 +642,18 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                 <thead>
                   <tr className="border-b border-[var(--border)] bg-[var(--muted-surface)]/40 text-[var(--text-secondary)]">
                     <th className="py-5 px-6 font-display font-extrabold text-sm text-start">{isFa ? "معیارهای مقایسه و کارکرد" : "Comparison Dimension"}</th>
-                    <th className="py-5 px-6 font-display font-bold text-sm text-center bg-white/[0.02]">{isFa ? "سئو سنتی (Classic SEO)" : "Traditional SEO"}</th>
-                    <th className="py-5 px-6 font-display font-black text-sm text-[#0284c7] dark:text-[#38bdf8] text-center bg-[#38bdf8]/5">{isFa ? "بهینه‌سازی هوش مصنوعی (GEO)" : "Generative Optimization (GEO)"}</th>
+                    <th className="py-5 px-6 font-display font-bold text-sm text-center bg-white/[0.02]">{isFa ? "سئوی سنتی" : "Traditional SEO"}</th>
+                    <th className="py-5 px-6 font-display font-black text-sm text-[#0284c7] dark:text-[#38bdf8] text-center bg-[#38bdf8]/5">{isFa ? "بهینه‌سازی برای موتورهای هوشمند" : "Generative Optimization (GEO)"}</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[var(--border)] text-xs font-bold">
                   {[
                     { dim: isFa ? "محل نمایش رتبه‌بندی" : "Primary Search Target", seo: isFa ? "صفحات آبی و نتایج متنی ده تایی گوگل" : "Standard Blue Page Link List (10-blue links)", geo: isFa ? "پاسخ‌های ترکیبی و ارجاعات چت‌بات‌ها" : "Synthesized Paragraph Answers & Dynamic Conversational Widgets" },
-                    { dim: isFa ? "سیستم استناد و لینک" : "Citation & Reference Logic", seo: isFa ? "لینک‌های فالو و نوفالو در صفحات وب" : "Backlink Anchor", geo: isFa ? "ارجاعات متنی مرجع و دایالکتیکی مدل زبانی" : "Inline markdown citation annotations linked directly to brand docs" },
-                    { dim: isFa ? "گراف دانش برند" : "Entity Understanding", seo: isFa ? "تگ‌های متاداده و کلمات کلیدی هدرها" : "Keyword Densities", geo: isFa ? "نگاشت موجودیت‌های ۳-تایی و روابط منطقی" : "Semantic entity triples & localized contextual relevance matching" },
-                    { dim: isFa ? "رصد پرومپت و پاسخ" : "Interactive Prompt Focus", seo: isFa ? "حجم جستجوی کلمات کلیدی ساده" : "Static Keyword Volumes", geo: isFa ? "پایش سناریوهای پرومپت و شبیه‌سازی کاربر" : "Simulated conversational prompt patterns and dialectic query streams" },
-                    { dim: isFa ? "پایش توهم زبانی" : "Hallucination Control", seo: isFa ? "تطابق نداشتن متن با کوئری جستجو" : "Not applicable", geo: isFa ? "شناسایی استناد غلط و ارجاع اشتباه به رقیب" : "Identifying claim hijack events & factual errors generated by model" },
-                    { dim: isFa ? "رویکرد بهینه‌سازی" : "Optimization Directives", seo: isFa ? "افزایش چگالی کلمات کلیدی صفحه" : "Keyword stuffing & static indexing tags", geo: isFa ? "اصلاح انسجام متون و مدل‌سازی معنایی" : "Refining document semantic cohesion & semantic authority declaration" },
+                    { dim: isFa ? "سیستم استناد و لینک" : "Citation & Reference Logic", seo: isFa ? "پیوندهای دارای اعتبار و بدون انتقال اعتبار در صفحات وب" : "Backlink Anchor", geo: isFa ? "ارجاعات متنی مرجع و دایالکتیکی مدل زبانی" : "Inline markdown citation annotations linked directly to brand docs" },
+                    { dim: isFa ? "گراف دانش برند" : "Entity Understanding", seo: isFa ? "داده‌های توصیفی و واژه‌های کلیدی در عنوان‌های صفحات" : "Keyword Densities", geo: isFa ? "نگاشت موجودیت‌های ۳-تایی و روابط منطقی" : "Semantic entity triples & localized contextual relevance matching" },
+                    { dim: isFa ? "رصد پرومپت و پاسخ" : "Interactive Prompt Focus", seo: isFa ? "حجم جستجوی کلمات کلیدی ساده" : "Static Keyword Volumes", geo: isFa ? "پایش پرسش‌های کاربران و شبیه‌سازی نیازهای متداول آن‌ها" : "Simulated conversational prompt patterns and dialectic query streams" },
+                    { dim: isFa ? "پایش توهم زبانی" : "Hallucination Control", seo: isFa ? "تطابق نداشتن متن با کوئری جستجو" : "Not applicable", geo: isFa ? "شناسایی ارجاع نادرست و نسبت‌دادن اطلاعات رقبا به برند" : "Identifying claim hijack events & factual errors generated by model" },
+                    { dim: isFa ? "رویکرد بهینه‌سازی" : "Optimization Directives", seo: isFa ? "افزایش چگالی کلمات کلیدی صفحه" : "Keyword stuffing & static indexing tags", geo: isFa ? "بهبود انسجام محتوا و تقویت ارتباط معنایی مطالب" : "Refining document semantic cohesion & semantic authority declaration" },
                   ].map((row, i) => (
                     <tr key={i} className="hover:bg-[var(--muted-surface)]/20 transition-colors">
                       <td className="py-4.5 px-6 text-[var(--text-secondary)] text-start">{row.dim}</td>
@@ -675,11 +675,11 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
           <div className="text-center max-w-3xl mx-auto space-y-4">
             <span className="text-xs uppercase font-black tracking-widest text-[#38bdf8]">{isFa ? "محیط برنامه‌نویسان و راهنمای استقرار" : "DEVELOPER & API HUB"}</span>
             <h2 className="font-display font-black text-3xl md:text-4xl text-gradient-brand">
-              {isFa ? "پیش‌نمایش مرکز مستندات فنی و API" : "System Documentation Hub"}
+              {isFa ? "پیش‌نمایش مرکز مستندات فنی و راهنمای برنامه‌نویسی" : "System Documentation Hub"}
             </h2>
             <p className="text-[var(--text-secondary)]">
               {isFa
-                ? "پلتفرم ما مجهز به REST API قدرتمند، کیت‌های توسعه نرم‌افزار (SDK) و هوک‌های امن برای توسعه‌دهندگان است."
+                ? "اوژن امکان اتصال سامانه‌های دیگر، توسعه ابزارهای اختصاصی و دریافت اعلان‌های خودکار و امن را برای برنامه‌نویسان فراهم می‌کند."
                 : "Explore core concepts, REST API reference, webhooks, and developer guidelines to scale custom setups."}
             </p>
           </div>
@@ -687,14 +687,14 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
           {/* Grid of 12 documentation categories */}
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { title: isFa ? "شروع سریع" : "Getting Started", desc: isFa ? "مفاهیم اساسی AEO و GEO" : "Introduction to brand footprint modeling.", icon: BookOpen, slug: "introduction-to-brandgraph" },
-              { title: isFa ? "معماری پلتفرم" : "Platform Concepts", desc: isFa ? "مکانیزم خزش Firecrawl" : "How crawler clusters scan public pages.", icon: Layers, slug: "infrastructure-architecture" },
-              { title: isFa ? "رابط برنامه‌نویسی REST API" : "REST API References", desc: isFa ? "توضیح متدهای GET / POST" : "Exposing JSON endpoints for external RAG queries.", icon: Terminal, slug: "ai-pipeline-architecture" },
-              { title: isFa ? "اعتبارسنجی و امنیت" : "Authentication Tokens", desc: isFa ? "امضای کلیدهای API و دسترسی" : "How API keys enforce tenant-isolation rules.", icon: Lock, slug: "multi-tenant-isolation" },
-              { title: isFa ? "کیت‌های توسعه (SDKs)" : "Software SDKs", desc: isFa ? "کتابخانه‌های پایتون و جاوااسکریپت" : "Official NPM and Python packages.", icon: FileCode, slug: "knowledge-graph-design" },
+              { title: isFa ? "شروع سریع" : "Getting Started", desc: isFa ? "مفاهیم بهینه‌سازی برای موتورهای پاسخ‌گو و مولد" : "Introduction to brand footprint modeling.", icon: BookOpen, slug: "introduction-to-brandgraph" },
+              { title: isFa ? "معماری پلتفرم" : "Platform Concepts", desc: isFa ? "روش بررسی و گردآوری اطلاعات صفحات عمومی" : "How crawler clusters scan public pages.", icon: Layers, slug: "infrastructure-architecture" },
+              { title: isFa ? "مستندات رابط برنامه‌نویسی" : "REST API References", desc: isFa ? "آشنایی با روش‌های دریافت و ارسال اطلاعات" : "Exposing JSON endpoints for external RAG queries.", icon: Terminal, slug: "ai-pipeline-architecture" },
+              { title: isFa ? "اعتبارسنجی و امنیت" : "Authentication Tokens", desc: isFa ? "مدیریت کلیدهای دسترسی و مجوزها" : "How API keys enforce tenant-isolation rules.", icon: Lock, slug: "multi-tenant-isolation" },
+              { title: isFa ? "بسته‌های توسعه نرم‌افزار" : "Software SDKs", desc: isFa ? "کتابخانه‌های پایتون و جاوااسکریپت" : "Official NPM and Python packages.", icon: FileCode, slug: "knowledge-graph-design" },
               { title: isFa ? "وب‌هوک‌ها" : "Webhooks Stream", desc: isFa ? "هشدارهای توهم زنده" : "Send claim safety flags to Discord/Slack.", icon: Workflow, slug: "ai-pipeline-architecture" },
-              { title: isFa ? "تامین‌کنندگان هوش زبانی" : "AI Providers Integrated", desc: isFa ? "پشتیبانی OpenAI و کلود" : "Details on OpenAI, Anthropic, and Llama setups.", icon: Brain, slug: "introduction-to-brandgraph" },
-              { title: isFa ? "امنیت و جداسازی داده" : "Architecture & Security", desc: isFa ? "مدیریت لایه‌ها و RLS" : "Enforcing enterprise-grade RLS guidelines.", icon: ShieldCheck, slug: "multi-tenant-isolation" }
+              { title: isFa ? "تامین‌کنندگان هوش زبانی" : "AI Providers Integrated", desc: isFa ? "پشتیبانی از ارائه‌دهندگان گوناگون هوش مصنوعی" : "Details on OpenAI, Anthropic, and Llama setups.", icon: Brain, slug: "introduction-to-brandgraph" },
+              { title: isFa ? "امنیت و جداسازی داده" : "Architecture & Security", desc: isFa ? "مدیریت سطح دسترسی و جداسازی داده‌ها" : "Enforcing enterprise-grade RLS guidelines.", icon: ShieldCheck, slug: "multi-tenant-isolation" }
             ].map((doc, idx) => {
               const Icon = doc.icon;
               return (
@@ -741,10 +741,10 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { title: isFa ? "وبلاگ مهندسی" : "Engineering Blog", desc: isFa ? "آخرین مقالات تکنولوژی سئو معنایی و هوش زبانی." : "Technical updates on conversational search visibility and web crawlers.", icon: Newspaper, link: `/${locale}/blog` },
+              { title: isFa ? "وبلاگ مهندسی" : "Engineering Blog", desc: isFa ? "آخرین مقاله‌ها درباره بهینه‌سازی معنایی و سامانه‌های هوشمند." : "Technical updates on conversational search visibility and web crawlers.", icon: Newspaper, link: `/${locale}/blog` },
               { title: isFa ? "مطالعات موردی و موفقیت" : "Case Studies", desc: isFa ? "بررسی داستان موفقیت برندهای بزرگ در تصاحب سهم استناد." : "Real-world examples of enterprise brands mitigating claims risk.", icon: MessagesSquare, link: `/${locale}/blog` },
-              { title: isFa ? "بنچ‌مارک‌های صنعت" : "Industry Benchmarks", desc: isFa ? "سنجش سهم صدای صنایع مختلف در مدل‌های ChatGPT." : "Analyzing conversion metrics and citation performance by sector.", icon: FileSpreadsheet, link: `/${locale}/blog` },
-              { title: isFa ? "نقشه راه محصول (Roadmap)" : "Changelog & Roadmap", desc: isFa ? "آخرین دستاوردهای فنی و قابلیت‌های اضافه شده به پلتفرم." : "Exposing the pipeline and quarterly releases for our software suite.", icon: BookMarked, link: `/${locale}/dashboard` }
+              { title: isFa ? "بنچ‌مارک‌های صنعت" : "Industry Benchmarks", desc: isFa ? "مقایسه جایگاه برندها در پاسخ‌های سامانه‌های هوشمند در صنایع گوناگون." : "Analyzing conversion metrics and citation performance by sector.", icon: FileSpreadsheet, link: `/${locale}/blog` },
+              { title: isFa ? "نقشه راه محصول" : "Changelog & Roadmap", desc: isFa ? "آخرین دستاوردهای فنی و قابلیت‌های اضافه شده به پلتفرم." : "Exposing the pipeline and quarterly releases for our software suite.", icon: BookMarked, link: `/${locale}/dashboard` }
             ].map((res, idx) => {
               const Icon = res.icon;
               return (
@@ -788,7 +788,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
               <div className="space-y-6">
                 <div className="space-y-1">
                   <span className="text-[10px] px-2.5 py-0.5 rounded bg-zinc-500/10 text-zinc-400 font-bold uppercase tracking-wider">{isFa ? "کسب‌وکارهای کوچک" : "STARTER"}</span>
-                  <h3 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "پلن آغازین" : "Starter"}</h3>
+                  <h3 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "طرح آغازین" : "Starter"}</h3>
                   <p className="text-xs text-[var(--text-muted)]">{isFa ? "پایش پایه‌ای حضور برند در نتایج." : "Establish brand footprints inside foundational memories."}</p>
                 </div>
 
@@ -804,7 +804,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                   </li>
                   <li className="flex items-center gap-2">
                     <Check size={14} className="text-[#38bdf8]" />
-                    <span>{isFa ? "خزش تا ۵۰۰ صفحه با Firecrawl" : "Crawl up to 500 pages/mo"}</span>
+                    <span>{isFa ? "بررسی تا ۵۰۰ صفحه در ماه" : "Crawl up to 500 pages/mo"}</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <Check size={14} className="text-[#38bdf8]" />
@@ -818,7 +818,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                   onClick={() => scrollToRef(freeAuditRef)}
                   className="w-full py-3 rounded-xl border border-[var(--border)] text-[var(--text-primary)] hover:border-[#38bdf8] text-xs font-bold transition-all cursor-pointer"
                 >
-                  {isFa ? "انتخاب پلن آغازین" : "Select Starter Plan"}
+                  {isFa ? "انتخاب طرح آغازین" : "Select Starter Plan"}
                 </button>
               </div>
             </div>
@@ -829,7 +829,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
               <div className="space-y-6">
                 <div className="space-y-1">
                   <span className="text-[10px] px-2.5 py-0.5 rounded bg-[#38bdf8]/10 text-[#38bdf8] font-bold uppercase tracking-wider">{isFa ? "شرکت‌های متوسط" : "GROWTH"}</span>
-                  <h3 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "پلن رشد" : "Growth"}</h3>
+                  <h3 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "طرح رشد" : "Growth"}</h3>
                   <p className="text-xs text-[var(--text-muted)]">{isFa ? "پایش رقبای بازار و تحلیل عمیق توهم‌ها." : "Mitigate claim errors and track multiple competitors."}</p>
                 </div>
 
@@ -845,7 +845,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                   </li>
                   <li className="flex items-center gap-2">
                     <Check size={14} className="text-[#38bdf8]" />
-                    <span>{isFa ? "خزش تا ۳,۰۰۰ صفحه با Firecrawl" : "Crawl up to 3,000 pages/mo"}</span>
+                    <span>{isFa ? "بررسی تا ۳٬۰۰۰ صفحه در ماه" : "Crawl up to 3,000 pages/mo"}</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <Check size={14} className="text-[#38bdf8]" />
@@ -863,7 +863,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                   onClick={() => scrollToRef(freeAuditRef)}
                   className="w-full py-3 rounded-xl bg-gradient-to-r from-[#38bdf8] to-[#f97316] text-white text-xs font-bold shadow-lg shadow-sky-500/20 hover:scale-[1.02] transition-transform cursor-pointer"
                 >
-                  {isFa ? "انتخاب پلن رشد (پیشنهادی)" : "Choose Growth Plan"}
+                  {isFa ? "انتخاب طرح رشد (پیشنهادی)" : "Choose Growth Plan"}
                 </button>
               </div>
             </div>
@@ -873,7 +873,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
               <div className="space-y-6">
                 <div className="space-y-1">
                   <span className="text-[10px] px-2.5 py-0.5 rounded bg-purple-500/10 text-purple-400 font-bold uppercase tracking-wider">{isFa ? "هلدینگ‌ها و رهبران" : "ENTERPRISE"}</span>
-                  <h3 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "پلن سازمانی" : "Enterprise"}</h3>
+                  <h3 className="text-xl font-black text-[var(--text-primary)] font-display">{isFa ? "طرح سازمانی" : "Enterprise"}</h3>
                   <p className="text-xs text-[var(--text-muted)]">{isFa ? "کلاستر اختصاصی و سیستم‌های امنیتی کامل." : "For market leaders demanding absolute data isolation SLAs."}</p>
                 </div>
 
@@ -888,11 +888,11 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
                   </li>
                   <li className="flex items-center gap-2">
                     <Check size={14} className="text-[#38bdf8]" />
-                    <span>{isFa ? "کلاستر اختصاصی خزش با Firecrawl" : "Dedicated private crawling instances"}</span>
+                    <span>{isFa ? "زیرساخت اختصاصی برای بررسی صفحات وب" : "Dedicated private crawling instances"}</span>
                   </li>
                   <li className="flex items-center gap-2">
                     <Check size={14} className="text-[#38bdf8]" />
-                    <span>{isFa ? "سیستم امنیتی SSO و MFA اختصاصی" : "SAML SSO, custom data retention SLAs"}</span>
+                    <span>{isFa ? "ورود یکپارچه و تأیید هویت چندمرحله‌ای" : "SAML SSO, custom data retention SLAs"}</span>
                   </li>
                 </ul>
               </div>
@@ -918,7 +918,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
           </h2>
           <p className="text-base md:text-lg text-[var(--text-secondary)] font-medium leading-relaxed max-w-2xl mx-auto">
             {isFa
-              ? "آدرس دامنه خود را بلافاصله آنالیز کنید تا تگ‌های متادیتا و سلامت ساختار آن در خزش Firecrawl سنجش گردد."
+              ? "نشانی وب‌سایت خود را وارد کنید تا داده‌های توصیفی، ساختار صفحه‌ها و امکان دسترسی به محتوای آن بررسی شود."
               : "Analyze your website structure right now to check meta elements, H1 tags, and crawler indexability status."}
           </p>
 
@@ -928,7 +928,7 @@ export default function MarketingLandingPage({ params }: { params: Promise<{ loc
               className="w-full sm:w-auto px-8 py-4 rounded-xl text-white text-base font-bold bg-gradient-to-r from-[#38bdf8] to-[#f97316] shadow-xl hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer"
             >
               <Sparkles size={16} className="animate-pulse" />
-              <span>{isFa ? "شروع آنالیز رایگان وب‌سایت" : "Start Free Audit Scanner"}</span>
+              <span>{isFa ? "شروع بررسی رایگان وب‌سایت" : "Start Free Audit Scanner"}</span>
             </button>
 
             <Link href={`/${locale}/contact`} className="w-full sm:w-auto">

@@ -240,7 +240,7 @@ export default function PromptsPage() {
           </p>
 
           <Input
-            label={isRtl ? "متن پرامپت (Query Text)" : "Prompt Query Text"}
+            label={isRtl ? "متن پرسش" : "Prompt Query Text"}
             placeholder={isRtl ? "بهترین نرم افزار حسابداری..." : "e.g. Best accounting software for startups..."}
             value={newQuery}
             onChange={(e) => setNewQuery(e.target.value)}
