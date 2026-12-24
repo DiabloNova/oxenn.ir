@@ -70,7 +70,7 @@ export function Header() {
           {/* Brand & Logo */}
           <Link
             href={`/${language}`}
-            aria-label={isFa ? "صفحه نخست سئورچبل" : "Seorchable Homepage"}
+            aria-label={isFa ? "صفحه نخست اوژن" : "oxenn homepage"}
             className="flex items-center justify-center shrink-0 rounded-[var(--radius-md)] focus-visible:ring-2 focus-visible:ring-[var(--sky-blue-500)]/40 focus-visible:outline-none outline-none"
           >
             <SeorchableLogo className="w-10 h-10 transition-transform duration-300 hover:scale-[1.05]" />
