@@ -1,11 +1,11 @@
 // Application metadata configuration
 export const siteConfig = {
-  name: "OXENN",
-  description: "Product and market intelligence for clearer decisions and evidence-based plans.",
+  name: "oxenn",
+  description: "AI visibility and brand intelligence for answer engines and generative search.",
   url: "https://oxenn.ir",
   ogImage: "https://oxenn.ir/icon.svg",
   links: {
-    github: "https://github.com/seorchable",
+    github: "https://github.com/DiabloNova/oxenn.ir",
   },
 };
 
