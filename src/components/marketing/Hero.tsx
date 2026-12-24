@@ -29,9 +29,9 @@ export function Hero() {
   };
 
   const chips = [
-    { icon: TrendingUp, fa: "افزایش ۳٫۸ برابری ارجاع", en: "3.8× more citations" },
-    { icon: ShieldCheck, fa: "پایش لحظه‌ای توهم برند", en: "Live hallucination watch" },
-    { icon: Zap, fa: "اتصال به ۴ موتور هوش مصنوعی", en: "4 AI engines connected" },
+    { icon: TrendingUp, fa: "افزایش ۳٫۸ برابری ارجاع به برند", en: "3.8× more citations" },
+    { icon: ShieldCheck, fa: "بررسی لحظه‌ای خطاهای مربوط به برند", en: "Live hallucination watch" },
+    { icon: Zap, fa: "اتصال به چهار سامانه هوش مصنوعی", en: "4 AI engines connected" },
   ];
 
   return (
@@ -47,7 +47,7 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full rounded-full bg-[var(--color-primary-600)] opacity-70 animate-ping" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--color-primary-600)]" />
             </span>
-            {isFa ? "پلتفرم نسل‌بعدی AEO و GEO" : "Next-generation AEO & GEO platform"}
+            {isFa ? "راهکارهای هوشمند برای دیده‌شدن در موتورهای پاسخ‌گو و مولد" : "Next-generation AEO & GEO platform"}
           </span>
 
           <h1 className="font-display font-black tracking-tight text-balance text-5xl sm:text-6xl md:text-7xl leading-[1.15]">
@@ -64,7 +64,7 @@ export function Hero() {
 
           <p className="text-lg md:text-xl text-[var(--text-secondary)] leading-relaxed max-w-2xl mx-auto text-pretty">
             {isFa
-              ? "ما با ارائه راهکارهای یکپارچه بهینه‌سازی سایت (SEO) و موتورهای پاسخگو (AEO)، شما را به اولین انتخاب مخاطبان تبدیل می‌کنیم."
+              ? "با بررسی فنی وب‌سایت و بهبود محتوا، کمک می‌کنیم برند شما در پاسخ‌های سامانه‌های هوشمند بهتر شناخته شود و اعتماد مخاطبان را به دست آورد."
               : "With integrated Search (SEO) and Answer Engine (AEO) optimization, we make your brand the first choice for your audience."}
           </p>
 
