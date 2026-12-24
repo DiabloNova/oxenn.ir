@@ -10,12 +10,12 @@ import "../globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: `${siteConfig.name} — هوشمندی و دیده‌شدن برند سئورچبل`,
+    default: `${siteConfig.name} — هوشمندی محصول و بازار`,
     template: `%s | ${siteConfig.name}`,
   },
   description:
-    "سنجش، محافظت و بهینه‌سازی نحوه‌ی ارجاع به برند شما در ChatGPT، Gemini، Claude و Perplexity. پلتفرم نسل‌بعدی AEO و GEO با سئورچبل seorchable.ir.",
-  keywords: ["AEO", "GEO", "Brand Intelligence", "AI visibility", "سئورچبل", "seorchable.ir", "دیده‌شدن برند"],
+    "تحلیل محصول و بازار، ارزیابی حضور برند در سامانه‌های هوش مصنوعی و تبدیل داده‌ها به تصمیم‌های روشن‌تر با اوژن.",
+  keywords: ["AEO", "GEO", "Brand Intelligence", "AI visibility", "دیده‌شدن برند"],
   metadataBase: new URL(siteConfig.url),
   openGraph: {
     title: siteConfig.name,
