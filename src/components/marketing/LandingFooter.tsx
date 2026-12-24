@@ -180,7 +180,7 @@ export function LandingFooter() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
           <span className="text-[var(--text-muted)] font-medium">
             © {new Date().getFullYear()} {C.brand[language]}.{" "}
-            {isFa ? "تمامی حقوق مادی و معنوی محفوظ است." : "All rights reserved. BrandGraph / seorchable.ir"}
+            {isFa ? "تمامی حقوق مادی و معنوی محفوظ است." : "All rights reserved."}
           </span>
           <div className="flex items-center gap-4 text-[var(--text-muted)] font-bold">
             <span className="inline-flex items-center gap-1.5 text-xs text-emerald-500">
