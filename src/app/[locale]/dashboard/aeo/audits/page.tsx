@@ -286,38 +286,38 @@ export default function AeoAuditsPage() {
               <CardContent className="py-5 space-y-4">
                 {[
                   {
-                    name: isRtl ? "دیده شدن در پاسخ (Answer Visibility)" : "AI Answer Visibility",
+                    name: isRtl ? "دیده‌شدن در پاسخ‌ها" : "AI Answer Visibility",
                     score: activeAudit.metrics.answerVisibilityScore || 0,
                     weight: "20%",
                     desc: isRtl ? "سطح ذکر نام برند در پاسخ‌ها" : "Categorical level of brand mentions inside generative texts"
                   },
                   {
-                    name: isRtl ? "تکرار ذکر نام برند (Brand Mentions)" : "Brand Mentions Strength",
+                    name: isRtl ? "دفعات اشاره به برند" : "Brand Mentions Strength",
                     score: activeAudit.metrics.brandMentionScore || 0,
                     weight: "15%",
                     desc: isRtl ? "تعداد دفعات شناسایی الگوهای متنی برند" : "Occurrences, variants, and Persians/English aliases matched"
                   },
                   {
-                    name: isRtl ? "شناخت موجودیت معنایی (Entity Recognition)" : "Entity Recognition Status",
+                    name: isRtl ? "شناسایی موجودیت‌های برند" : "Entity Recognition Status",
                     score: activeAudit.metrics.entityRecognitionScore || 0,
                     weight: "15%",
                     desc: isRtl ? "انطباق موجودیت برند با رده‌های گراف دانش" : "Association confidence mapped inside semantic knowledge indexes"
                   },
                   {
-                    name: isRtl ? "حضور در ارجاعات استنادی (Citation Presence)" : "Citation Presence Rating",
+                    name: isRtl ? "حضور در منابع استنادی" : "Citation Presence Rating",
                     score: activeAudit.metrics.citationPresenceScore || 0,
                     weight: "15%",
                     desc: isRtl ? "وجود لینک‌های مراجع و سایت برند در پاسخ" : "Verification of parsed URL references pointing to first/third parties"
                   },
                   {
-                    name: isRtl ? "اعتبار مراجع استناد (Source Authority)" : "Source Authority Score",
+                    name: isRtl ? "اعتبار منابع استنادی" : "Source Authority Score",
                     score: activeAudit.metrics.sourceAuthorityScore || 0,
                     weight: "15%",
                     desc: isRtl ? "اعتبار دامنه‌های استناد داده شده (یا نامشخص)" : "Authority score of links, displaying 'unknown' for missing domain data",
                     isAuthority: true
                   },
                   {
-                    name: isRtl ? "انضمام برند در پاسخ نهایی (Answer Inclusion)" : "Answer Inclusion Score",
+                    name: isRtl ? "حضور برند در پاسخ نهایی" : "Answer Inclusion Score",
                     score: activeAudit.metrics.answerInclusionScore || 0,
                     weight: "20%",
                     desc: isRtl ? "قرارگیری برند به عنوان راه‌حل اصلی پرسش کاربر" : "Determining whether target is an active candidate solution or side mention"
