@@ -26,8 +26,8 @@ export function Header() {
   }, []);
 
   const solutionsItems = [
-    { label: isFa ? "بهینه‌سازی GEO" : "GEO Optimization", value: "geo", href: `/${language}/solutions/geo` },
-    { label: isFa ? "بهینه‌سازی پاسخ‌ها AEO" : "AEO Optimization", value: "aeo", href: `/${language}/solutions/aeo` },
+    { label: isFa ? "بهینه‌سازی برای موتورهای مولد" : "GEO Optimization", value: "geo", href: `/${language}/solutions/geo` },
+    { label: isFa ? "بهینه‌سازی برای موتورهای پاسخ‌گو" : "AEO Optimization", value: "aeo", href: `/${language}/solutions/aeo` },
     { label: isFa ? "محافظت از برند" : "Brand Protection", value: "protection", href: `/${language}/solutions/protection` },
     { label: isFa ? "رادار تحلیل رقابتی" : "Competitive Radar", value: "radar", href: `/${language}/solutions/radar` },
     { label: isFa ? "همه راهکارها" : "All Solutions", value: "solutions", href: `/${language}/solutions` },
@@ -132,7 +132,7 @@ export function Header() {
               className="px-3 py-2 text-sm font-semibold text-[var(--text-secondary)] hover:text-[var(--text-primary)] rounded-[var(--radius-md)] transition-colors flex items-center gap-1"
             >
               <span>{isFa ? "مستندات فنی" : "Documentation"}</span>
-              <span className="text-[9px] bg-[var(--sky-blue-500)]/20 text-[var(--sky-blue-500)] px-1.5 py-0.5 rounded font-black font-mono">NEW</span>
+              <span className="text-[9px] bg-[var(--sky-blue-500)]/20 text-[var(--sky-blue-500)] px-1.5 py-0.5 rounded font-black font-mono">{isFa ? "جدید" : "NEW"}</span>
             </Link>
 
             {/* Resources */}
