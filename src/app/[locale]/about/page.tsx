@@ -28,12 +28,12 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
               <span>{isFa ? "درباره‌ی ما" : "About Us"}</span>
             </span>
             <h1 className="font-display font-black text-4xl sm:text-5xl text-gradient-brand">
-              {isFa ? "آینده بهینه‌سازی موتورهای پاسخگو" : "The Future of AI Optimization"}
+              {isFa ? "اوژن؛ شناخت دقیق‌تر برند در دنیای هوش مصنوعی" : "oxenn: clearer brand intelligence for the AI era"}
             </h1>
             <p className="text-lg text-[var(--text-secondary)] leading-relaxed max-w-2xl mx-auto">
               {isFa
-                ? "OXENN پلتفرم هوشمندی ارزیابی و بهبود محصول و بازار است که به کسب‌وکارها کمک می‌کند حضور برند و محصولات خود را در موتورهای پاسخ‌گو و سامانه‌های هوش مصنوعی بهتر درک و بهینه‌سازی کنند."
-                : "OXENN is a product and market intelligence platform that helps businesses understand and improve how their brands and products are represented across answer engines and AI systems."}
+                ? "اوژن به کسب‌وکارها کمک می‌کند بفهمند سامانه‌های هوشمند، برند و محصولاتشان را چگونه می‌شناسند و معرفی می‌کنند؛ سپس با تحلیل داده‌ها و شناسایی کاستی‌ها، مسیر بهبود حضور دیجیتالشان را پیدا کنند."
+                : "oxenn helps businesses understand how AI-powered search and answer systems represent their brands and products, identify gaps, and make evidence-led improvements."}
             </p>
           </div>
 
@@ -46,8 +46,8 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
               <h3 className="text-lg font-bold font-display">{isFa ? "ماموریت ما" : "Our Mission"}</h3>
               <p className="text-xs text-[var(--text-muted)] leading-relaxed font-medium">
                 {isFa
-                  ? "ما به برندها کمک می‌کنیم تا ساختارهای متاداده و محتواهای خود را به گونه‌ای ارتقا دهند که هوش مصنوعی بتواند آن‌ها را به راحتی درک کرده و بدون بروز توهم استناد دهد."
-                  : "We empower enterprise brands to refine their entity schemas, enabling models to index and recommend them accurately without hallucinating."}
+                  ? "مأموریت ما این است که به کسب‌وکارها دید روشنی از برداشت سامانه‌های هوشمند نسبت به برندشان بدهیم و راه بهبود محتوا، اطلاعات و اعتبار دیجیتال آن‌ها را هموار کنیم."
+                  : "We help organizations understand how AI systems interpret their brands and improve the information and evidence behind their digital presence."}
               </p>
             </div>
 
@@ -55,11 +55,11 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
               <div className="w-10 h-10 rounded-lg bg-orange-500/10 border border-orange-500/30 flex items-center justify-center text-orange-400">
                 <Award size={20} />
               </div>
-              <h3 className="text-lg font-bold font-display">{isFa ? "تکنولوژی پیشرو" : "Advanced Tech"}</h3>
+              <h3 className="text-lg font-bold font-display">{isFa ? "فناوری و تحلیل پیشرفته" : "Advanced technology and analysis"}</h3>
               <p className="text-xs text-[var(--text-muted)] leading-relaxed font-medium">
                 {isFa
-                  ? "بهره‌گیری از معماری پایش چندمدلی به همراه تحلیل‌های عمیق معنایی، گراف‌های دانش محلی و شاخص دیده‌شدن برخط برند."
-                  : "Leveraging multi-model agent execution pipelines alongside deep semantic analyzers, knowledge graphs, and real-time visibility metrics."}
+                  ? "با ترکیب تحلیل معنایی، بررسی منابع و سنجش دیده‌شدن برند، تصویری روشن و قابل اتکا از جایگاه آن در فضای دیجیتال ارائه می‌کنیم."
+                  : "We combine semantic analysis, source evaluation, and visibility measurement to provide a clear, evidence-based view of each brand’s digital presence."}
               </p>
             </div>
           </div>
@@ -71,8 +71,8 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
             </h2>
             <p className="text-sm text-[var(--text-secondary)] leading-relaxed font-medium">
               {isFa
-                ? "اوژن با تمرکز بر ارزیابی محصول و بازار، ابزارهایی برای تحلیل شواهد، شناخت فرصت‌ها و بهبود تصمیم‌گیری در فضای دیجیتال فراهم می‌کند."
-                : "OXENN helps teams make evidence-based product and market decisions and improve how their brands and products are represented across digital and AI-powered experiences."}
+                ? "چشم‌انداز اوژن، فراهم‌کردن ابزارهایی دقیق برای شناخت بهتر بازار، ارزیابی جایگاه برند و تبدیل داده‌ها به تصمیم‌های آگاهانه‌تر است."
+                : "oxenn aims to give teams the insight they need to understand their market, evaluate their brand position, and make better-informed decisions."}
             </p>
           </div>
         </div>
