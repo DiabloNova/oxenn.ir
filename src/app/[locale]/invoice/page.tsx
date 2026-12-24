@@ -29,7 +29,7 @@ export default function InvoicePaymentPage({ params }: { params: Promise<{ local
     discountFa: "۲,۵۰۰,۰۰۰ تومان",
     total: 1530.5,
     totalFa: "۷۶,۵۲۵,۰۰۰ تومان",
-    plan: isFa ? "طرح سازمانی پیشرفته (Enterprise Pro)" : "Enterprise Pro Platform Annual",
+    plan: isFa ? "طرح سازمانی ویژه" : "Enterprise Pro Platform Annual",
   };
 
   const handlePayment = (e: React.FormEvent) => {
@@ -193,7 +193,7 @@ export default function InvoicePaymentPage({ params }: { params: Promise<{ local
                   {paymentMethod === "crypto" && (
                     <div className="p-4 rounded-xl border border-white/5 bg-white/[0.02] space-y-4 animate-fade-in text-xs leading-relaxed text-slate-300">
                       <p className="font-bold text-[var(--orange-500)]">
-                        {isFa ? "پرداخت امن با رمزارز (USDT-TRC20):" : "Secure USDT-TRC20 Wallet Address:"}
+                        {isFa ? "پرداخت امن با تتر از طریق شبکه ترون:" : "Secure USDT-TRC20 Wallet Address:"}
                       </p>
                       <div className="p-3 rounded-lg bg-black/40 border border-white/10 font-mono break-all text-center text-[10px] select-all text-orange-400">
                         TX89aBv7XmP11h87qWzL2oQ9kR33tP55yZ
@@ -368,7 +368,7 @@ export default function InvoicePaymentPage({ params }: { params: Promise<{ local
                 className="px-4 py-2.5 rounded-xl border border-white/10 hover:border-white/20 text-slate-300 hover:text-white text-xs font-bold transition-all flex items-center gap-2 cursor-pointer bg-slate-900/50"
               >
                 <Download size={14} />
-                <span>{isFa ? "دانلود PDF" : "Download PDF"}</span>
+                <span>{isFa ? "دریافت نسخه قابل چاپ" : "Download PDF"}</span>
               </button>
             </div>
 
