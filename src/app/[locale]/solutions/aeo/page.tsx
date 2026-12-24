@@ -25,10 +25,10 @@ export default function AeoSolutionPage({ params }: { params: Promise<{ locale: 
           <div className="text-center space-y-4">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/10 border border-orange-500/30 text-xs font-bold text-orange-400">
               <Sparkles size={12} className="animate-pulse" />
-              <span>{isFa ? "بهینه‌سازی AEO" : "AEO Optimization"}</span>
+              <span>{isFa ? "بهینه‌سازی برای موتورهای پاسخ‌گو" : "AEO Optimization"}</span>
             </span>
             <h1 className="font-display font-black text-4xl sm:text-5xl text-gradient-brand">
-              {isFa ? "بهینه‌سازی موتورهای پاسخگو (AEO)" : "Answer Engine Optimization"}
+              {isFa ? "بهینه‌سازی برای موتورهای پاسخ‌گو" : "Answer Engine Optimization"}
             </h1>
             <p className="text-lg text-[var(--text-secondary)] leading-relaxed max-w-2xl mx-auto">
               {isFa
@@ -59,7 +59,7 @@ export default function AeoSolutionPage({ params }: { params: Promise<{ locale: 
             </p>
 
             <div className="p-4 rounded-xl border border-orange-500/20 bg-orange-500/5 space-y-2">
-              <h4 className="text-xs font-bold text-orange-400">{isFa ? "چرا بهینه‌سازی AEO اهمیت دارد؟" : "Why is AEO Vital?"}</h4>
+              <h4 className="text-xs font-bold text-orange-400">{isFa ? "چرا بهینه‌سازی برای موتورهای پاسخ‌گو اهمیت دارد؟" : "Why is AEO Vital?"}</h4>
               <ul className="text-xs text-[var(--text-muted)] space-y-1 font-semibold">
                 <li className="flex items-center gap-1.5">
                   <CheckCircle size={14} className="text-emerald-500" />
