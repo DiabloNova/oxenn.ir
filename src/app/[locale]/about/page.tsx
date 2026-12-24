@@ -32,8 +32,8 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
             </h1>
             <p className="text-lg text-[var(--text-secondary)] leading-relaxed max-w-2xl mx-auto">
               {isFa
-                ? "سئورچبل (seorchable.ir) اولین و برترین پلتفرم بهینه‌سازی موتورهای پاسخگوی هوش مصنوعی (AEO) و پایش دیده‌شدن برند شما در عصر مدل‌های زبانی بزرگ است."
-                : "seorchable.ir is the leading platform for Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO), tracking and maximizing brand citations in LLM responses."}
+                ? "OXENN پلتفرم هوشمندی ارزیابی و بهبود محصول و بازار است که به کسب‌وکارها کمک می‌کند حضور برند و محصولات خود را در موتورهای پاسخ‌گو و سامانه‌های هوش مصنوعی بهتر درک و بهینه‌سازی کنند."
+                : "OXENN is a product and market intelligence platform that helps businesses understand and improve how their brands and products are represented across answer engines and AI systems."}
             </p>
           </div>
 
@@ -71,8 +71,8 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
             </h2>
             <p className="text-sm text-[var(--text-secondary)] leading-relaxed font-medium">
               {isFa
-                ? "سئورچبل با تمرکز روی وب‌فارسی و بین‌المللی درصدد است تا خلاء بزرگ بازاریابی نوین در عصر چت‌بات‌ها را با ابزار سنجش پیشرفته و راهکارهای تولید محتوای بهینه‌شده حل کند. با پیوستن به ما، گامی بلند به سوی بهینه‌سازی حضور خود در نتایج پاسخ‌های موتورهای پاسخگو بردارید."
-                : "seorchable.ir bridges the critical gap in modern digital presence optimization. By standardizing crawl pipelines and resolving hallucinations, we establish semantic authority for top corporate teams."}
+                ? "اوژن با تمرکز بر ارزیابی محصول و بازار، ابزارهایی برای تحلیل شواهد، شناخت فرصت‌ها و بهبود تصمیم‌گیری در فضای دیجیتال فراهم می‌کند."
+                : "OXENN helps teams make evidence-based product and market decisions and improve how their brands and products are represented across digital and AI-powered experiences."}
             </p>
           </div>
         </div>
